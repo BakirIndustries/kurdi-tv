@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Haci TV – YouTube-Player</title>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#p{position:absolute;inset:0;width:100%;height:100%}</style>
+</head>
+<body>
+<div id="p"></div>
+<script>
+/* YouTube-Player für die Samsung-App „Haci TV“.
+   Die App läuft auf dem Fernseher als lokale Datei ohne Webadresse; YouTube verlangt
+   aber eine echte Seite als Einbettungsort. Diese Seite bettet den Player ganz normal ein
+   und nimmt die Befehle der App per postMessage entgegen. */
+var player = null, ready = false, queue = [];
+function send(o) { parent.postMessage(o, "*"); }
+function info() {
+  if (!player || !player.getPlaylistIndex) return {};
+  var d = {}; try { d = player.getVideoData() || {}; } catch (e) {}
+  return { i: player.getPlaylistIndex(), n: (player.getPlaylist() || []).length,
+           t: player.getCurrentTime ? player.getCurrentTime() : 0,
+           s: player.getPlayerState ? player.getPlayerState() : -1,
+           title: d.title || "", url: player.getVideoUrl ? player.getVideoUrl() : "" };
+}
+function create(o) {
+  if (player) { try { player.destroy(); } catch (e) {} player = null; document.body.innerHTML = '<div id="p"></div>'; }
+  var pv = o.playerVars || {}; pv.origin = location.origin;
+  var opts = { width: "100%", height: "100%", playerVars: pv, events: {
+    onReady: function () { send({ ev: "ready", info: info() }); },
+    onStateChange: function (e) { send({ ev: "state", data: e.data, info: info() }); },
+    onError: function (e) { send({ ev: "error", data: e.data, info: info() }); } } };
+  if (o.videoId) opts.videoId = o.videoId;
+  player = new YT.Player("p", opts);
+}
+function run(m) {
+  if (m.cmd === "create") return create(m.opts || {});
+  if (!player) return;
+  try {
+    if (m.cmd === "loadPlaylist") player.loadPlaylist(m.list, m.index || 0, m.start || 0);
+    else if (m.cmd === "unloadModule") player.unloadModule(m.name);
+    else if (m.cmd === "destroy") { player.destroy(); player = null; }
+    else if (typeof player[m.cmd] === "function") player[m.cmd]();
+  } catch (e) {}
+}
+window.addEventListener("message", function (e) {
+  var m = e.data; if (!m || !m.cmd) return;
+  if (!ready) queue.push(m); else run(m);
+});
+window.onYouTubeIframeAPIReady = function () { ready = true; queue.splice(0).forEach(run); };
+setInterval(function () { if (player) send({ ev: "info", info: info() }); }, 2000);
+var s = document.createElement("script"); s.src = "https://www.youtube.com/iframe_api";
+s.onerror = function () { send({ ev: "error", data: "api" }); };
+document.head.appendChild(s);
+send({ ev: "bridge" });
+</script>
+</body>
+</html>
