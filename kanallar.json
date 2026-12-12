@@ -1,5 +1,5 @@
 {
- "version": 202612121900,
+ "version": 202612122130,
  "updated": "2026-12-12",
  "note": "Senderliste für die App Kurdî TV. Nur offizielle, frei ausgelieferte Quellen der Sender.",
  "channels": [
@@ -164,11 +164,86 @@
   },
   {
    "group": "Tirkî",
+   "name": "Star TV",
+   "type": "youtube",
+   "channel": "UCsFINj3y7SjBaeUxiSdRjlA"
+  },
+  {
+   "group": "Tirkî",
+   "name": "Kanal 7",
+   "type": "youtube",
+   "channel": "UCcSTvyzpNjH__VgvDSArSEw"
+  },
+  {
+   "group": "Tirkî",
+   "name": "Yaprak Dökümü 7/24",
+   "type": "youtube",
+   "channel": "UCi-nK74pBX9Ou66z1j7KYPQ",
+   "note": "dizi"
+  },
+  {
+   "group": "Tirkî",
+   "name": "Bir Zamanlar Çukurova 7/24",
+   "type": "youtube",
+   "channel": "UCdWD3k5SQUGXpHDkioiTFCw",
+   "note": "dizi"
+  },
+  {
+   "group": "Tirkî",
+   "name": "Gelin 7/24",
+   "type": "youtube",
+   "channel": "UC0vRwRiJdcIKoa2bbQZzo2Q",
+   "note": "dizi"
+  },
+  {
+   "group": "Tirkî",
+   "name": "Taşacak Bu Deniz 7/24",
+   "type": "youtube",
+   "channel": "UCx7gLo8iS4ofgNfBENUxWDA",
+   "note": "dizi"
+  },
+  {
+   "group": "Tirkî",
    "name": "Digiturk",
    "type": "app",
    "appId": "BeINMediaG.STVTizenPlayGL",
    "androidPkg": "com.digiturkplayyd.androidbox.firetv.stick",
    "note": "hemû kanalên tirkî"
+  },
+  {
+   "group": "Kanalên Haci",
+   "name": "Haci Sînema",
+   "type": "tv",
+   "prog": "sinema",
+   "note": "fîlm, 24 saet"
+  },
+  {
+   "group": "Kanalên Haci",
+   "name": "Haci Kurdî",
+   "type": "tv",
+   "prog": "kurdi",
+   "note": "bi kurdî, 24 saet"
+  },
+  {
+   "group": "Kanalên Haci",
+   "name": "Haci Rêzefîlm",
+   "type": "tv",
+   "prog": "rezefilm",
+   "note": "dizi, 24 saet"
+  },
+  {
+   "group": "Kanalên Haci",
+   "name": "Haci Dîn",
+   "type": "tv",
+   "prog": "din",
+   "note": "dînî, 24 saet"
+  },
+  {
+   "group": "Kanalên Haci",
+   "name": "Haci Belgesel",
+   "type": "tv",
+   "prog": "belgesel",
+   "note": "belgefîlm, 24 saet"
   },
   {
    "group": "Dîn û Quran",
@@ -196,6 +271,122 @@
    "name": "Diyanet TV",
    "type": "youtube",
    "channel": "UC3d1AdmvAP6Jq16-WpD086g"
+  },
+  {
+   "group": "Dîn û Quran",
+   "name": "Semerkand TV",
+   "type": "youtube",
+   "channel": "UClPSWo5-c28YaFzUawH_oHA"
+  },
+  {
+   "group": "Radyo",
+   "name": "TRT Radyo 6",
+   "type": "stream",
+   "url": "https://radio-trtradyo6.medya.trt.com.tr/master.m3u8",
+   "note": "radyo"
+  },
+  {
+   "group": "Radyo",
+   "name": "TRT GAP Radyo",
+   "type": "stream",
+   "url": "https://radio-trtgap.medya.trt.com.tr/master.m3u8",
+   "note": "radyo"
+  },
+  {
+   "group": "Radyo",
+   "name": "TRT Türkü",
+   "type": "stream",
+   "url": "https://rd-trtturku.medya.trt.com.tr/master.m3u8",
+   "note": "radyo"
+  },
+  {
+   "group": "Radyo",
+   "name": "TRT Nağme",
+   "type": "stream",
+   "url": "https://rd-trtnagme.medya.trt.com.tr/master.m3u8",
+   "note": "radyo"
+  },
+  {
+   "group": "Radyo",
+   "name": "TRT Memleketim FM",
+   "type": "stream",
+   "url": "https://radio-trtmemleketimfm.medya.trt.com.tr/master.m3u8",
+   "note": "radyo"
+  },
+  {
+   "group": "Radyo",
+   "name": "Diyanet Kur'an Radyo",
+   "type": "stream",
+   "url": "https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8",
+   "note": "radyo"
+  },
+  {
+   "group": "Çand û kevneşopî",
+   "name": "Dengbêj",
+   "type": "playlist",
+   "list": "PLE4c99hMVnPE5bAJRoICXMunFJy62wm3w"
+  },
+  {
+   "group": "Çand û kevneşopî",
+   "name": "Konserên dengbêjan",
+   "type": "playlist",
+   "list": "PLE4c99hMVnPEiUeaYnwM7aRH0xD4pG8oT"
+  },
+  {
+   "group": "Çand û kevneşopî",
+   "name": "Jiyana Dengbêjan",
+   "type": "playlist",
+   "list": "PLP9NNQHXTDMIFxWAgUiSqdvNaqCVadNGA"
+  },
+  {
+   "group": "Çand û kevneşopî",
+   "name": "Rojên Berê",
+   "type": "playlist",
+   "list": "PLE4c99hMVnPGs8SgdsrOBPHS87OQLfv4N"
+  },
+  {
+   "group": "Çand û kevneşopî",
+   "name": "Xwezî Bi Rojên Berê",
+   "type": "playlist",
+   "list": "PLE4c99hMVnPEdZN4OlLfWC01wRur65oyW"
+  },
+  {
+   "group": "Çand û kevneşopî",
+   "name": "Bêrîvan (jiyana gund)",
+   "type": "playlist",
+   "list": "PLE4c99hMVnPGLiPwNRtY4YxAbGgKzzXok"
+  },
+  {
+   "group": "Çand û kevneşopî",
+   "name": "Çiya û Şivan",
+   "type": "playlist",
+   "list": "PLE4c99hMVnPG0j_of0ODbDR3wNfrRKhnE"
+  },
+  {
+   "group": "Çand û kevneşopî",
+   "name": "Rêwî",
+   "type": "playlist",
+   "list": "PLE4c99hMVnPGAUTBLN5qDc2CYDRj5px7T"
+  },
+  {
+   "group": "Çand û kevneşopî",
+   "name": "Çîrokên Qerejdaxê",
+   "type": "playlist",
+   "list": "PLE4c99hMVnPG_9KGBtGf8Ku0WlB2bv7HJ"
+  },
+  {
+   "group": "Çand û kevneşopî",
+   "name": "Deyiri Zazaki",
+   "type": "playlist",
+   "list": "PLE4c99hMVnPG-geqAUiyrHHIdkDvU9dAl",
+   "note": "zazakî"
+  },
+  {
+   "group": "Fîlm û rêzefîlm",
+   "name": "Fîlmên Kanal 7 (21 fîlm)",
+   "type": "files",
+   "prog": "k7",
+   "note": "tirkî"
   },
   {
    "group": "Fîlm û rêzefîlm",
@@ -283,6 +474,48 @@
    "type": "playlist",
    "list": "PLtApkPE49w-vn7WaRETi6DMweSKlA3YDv",
    "note": "Diyanet"
+  },
+  {
+   "group": "Fîlm û rêzefîlm",
+   "name": "Yeşil Deniz",
+   "type": "playlist",
+   "list": "PLm3-FYEZRvRdjjew4M2C3d2nTIqjc2ShE",
+   "note": "nostalji"
+  },
+  {
+   "group": "Fîlm û rêzefîlm",
+   "name": "Bizimkiler",
+   "type": "playlist",
+   "list": "PLQU1spPwlbLc823m1tPfFsuU59dgRqNsW",
+   "note": "nostalji"
+  },
+  {
+   "group": "Fîlm û rêzefîlm",
+   "name": "Perihan Abla",
+   "type": "playlist",
+   "list": "PLm3-FYEZRvReoi4h2zgnQqRWllx7-HCPE",
+   "note": "nostalji"
+  },
+  {
+   "group": "Fîlm û rêzefîlm",
+   "name": "Hayat Türküsü",
+   "type": "playlist",
+   "list": "PLm3-FYEZRvRdw9CSFlW33zSRT3ZS_Ui_x",
+   "note": "nostalji"
+  },
+  {
+   "group": "Fîlm û rêzefîlm",
+   "name": "Anadolu İnsanı",
+   "type": "playlist",
+   "list": "PL1NMKszIR_pSJr25ZSw9RO7I5WFiKEn_f",
+   "note": "belgesel"
+  },
+  {
+   "group": "Fîlm û rêzefîlm",
+   "name": "Gezelim Görelim",
+   "type": "playlist",
+   "list": "PLm3-FYEZRvRfEOxlL5iIaOe7kBr0VxlIR",
+   "note": "belgesel"
   },
   {
    "group": "Amedspor",
@@ -1189,6 +1422,4592 @@
    "ELvDh0NbWUg",
    "9IEEKcKe_HY",
    "iZ_1NV6VjPI"
+  ]
+ },
+ "programs": {
+  "k7": [
+   {
+    "t": "Amentü",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Ament%C3%BC_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5043,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Baba Evi",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Baba_Evi_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5058,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Bir Tas Çorba",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Bir_Tas_%C3%87orba_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 4955,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Bir Çift Çizme",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Bir_%C3%87ift_%C3%87izme_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 3715,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Canım Kardeşim",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Can%C4%B1m_Karde%C5%9Fim_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5211,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Eden Bulur",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Eden_Bulur_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5159,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Fadime'nin Destanı",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Fadime%27_nin_Destan%C4%B1_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5215,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Feride",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Feride_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5230,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Gözlerim Sende Kalacak",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/G%C3%B6zlerim_Sende_Kalacak_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 4668,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Hazine",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Hazine_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5020,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Kabe Yollarında",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Kabe_Yollar%C4%B1nda_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5374,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Kalbin Dili",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Kalbin_Dili_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5182,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Küçük Kalpler",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/K%C3%BC%C3%A7%C3%BCk_Kalpler_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5383,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Nene",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Nene_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 4932,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Rızk",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/R%C4%B1zk_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 4936,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Secde",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Secde_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5247,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Tövbekar",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/T%C3%B6vbekar_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 3773,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Vali",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Vali_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 4933,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Veysel Karani",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Veysel_Karani_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5392,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Yetim Hakkı",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Yetim_Hakk%C4%B1_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 2641,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Ümmü'nün Türküsü",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%C3%9Cmm%C3%BC%27n%C3%BCn_T%C3%BCrk%C3%BCs%C3%BC_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 4515,
+    "c": "Kanal 7 · CC BY 3.0"
+   }
+  ],
+  "sinema": [
+   {
+    "t": "Amentü",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Ament%C3%BC_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5043,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Zımıston",
+    "yt": "uT8RhLYmZZA",
+    "s": 3164
+   },
+   {
+    "t": "Baba Evi",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/84/Baba_Evi_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5058,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Hekimo",
+    "yt": "RGUZJzESWeo",
+    "s": 2797
+   },
+   {
+    "t": "Bir Tas Çorba",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Bir_Tas_%C3%87orba_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 4955,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Rizgan û Nûrê",
+    "yt": "lTMpvJukTvg",
+    "s": 2902
+   },
+   {
+    "t": "Bir Çift Çizme",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Bir_%C3%87ift_%C3%87izme_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 3715,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Derwêşê Evdî",
+    "yt": "T9W1vE75YkQ",
+    "s": 2648
+   },
+   {
+    "t": "Canım Kardeşim",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Can%C4%B1m_Karde%C5%9Fim_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5211,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Perîşan Xanim û Xelîl Beg - 2",
+    "yt": "iaHoLHZ6b5g",
+    "s": 3488
+   },
+   {
+    "t": "Eden Bulur",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Eden_Bulur_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5159,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Perîşan Xanim û Xelîl Beg -1",
+    "yt": "iSPpyUQXauM",
+    "s": 3787
+   },
+   {
+    "t": "Fadime'nin Destanı",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Fadime%27_nin_Destan%C4%B1_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5215,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Metran Îsa",
+    "yt": "ThMlLr-1Uxs",
+    "s": 4726
+   },
+   {
+    "t": "Feride",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Feride_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5230,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Nêçîrvano",
+    "yt": "n5IoKESLPUM",
+    "s": 2804
+   },
+   {
+    "t": "Gözlerim Sende Kalacak",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/G%C3%B6zlerim_Sende_Kalacak_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 4668,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Bêmal",
+    "yt": "XDAFtmu2MuU",
+    "s": 2007
+   },
+   {
+    "t": "Hazine",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Hazine_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5020,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Filîtê Quto",
+    "yt": "J9kZ2zJyd3U",
+    "s": 1616
+   },
+   {
+    "t": "Kabe Yollarında",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Kabe_Yollar%C4%B1nda_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5374,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Sînanê Kirîv",
+    "yt": "IFwos74-eTE",
+    "s": 1542
+   },
+   {
+    "t": "Kalbin Dili",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Kalbin_Dili_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5182,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Besna û Xelîl",
+    "yt": "rWJWvYkgVz4",
+    "s": 2933
+   },
+   {
+    "t": "Küçük Kalpler",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/K%C3%BC%C3%A7%C3%BCk_Kalpler_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5383,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Hesenê Mala Mûsa",
+    "yt": "rDR8AZ0CQ6k",
+    "s": 1369
+   },
+   {
+    "t": "Nene",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Nene_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 4932,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Siyabend û Xecê",
+    "yt": "PDE7gqO4QcA",
+    "s": 2731
+   },
+   {
+    "t": "Rızk",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/R%C4%B1zk_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 4936,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Îbo Begê Parsînî",
+    "yt": "xUYz6zGgD1E",
+    "s": 2337
+   },
+   {
+    "t": "Secde",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Secde_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5247,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Tövbekar",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/T%C3%B6vbekar_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 3773,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Vali",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Vali_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 4933,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Veysel Karani",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Veysel_Karani_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 5392,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Yetim Hakkı",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Yetim_Hakk%C4%B1_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 2641,
+    "c": "Kanal 7 · CC BY 3.0"
+   },
+   {
+    "t": "Ümmü'nün Türküsü",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%C3%9Cmm%C3%BC%27n%C3%BCn_T%C3%BCrk%C3%BCs%C3%BC_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": 4515,
+    "c": "Kanal 7 · CC BY 3.0"
+   }
+  ],
+  "kurdi": [
+   {
+    "t": "Zımıston",
+    "yt": "uT8RhLYmZZA",
+    "s": 3164
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 1",
+    "yt": "PYfeOqqINsM",
+    "s": 3350
+   },
+   {
+    "t": "Heyata Pêxember – 1",
+    "yt": "Vlbi1RGyWyM",
+    "s": 1805
+   },
+   {
+    "t": "Dostên Xwedê – 1",
+    "yt": "V0ObbbNn7nw",
+    "s": 1005
+   },
+   {
+    "t": "Li Bin Dara Zeytûnê",
+    "yt": "y6_Ye4CvhYg",
+    "s": 3111
+   },
+   {
+    "t": "Hekimo",
+    "yt": "RGUZJzESWeo",
+    "s": 2797
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 2",
+    "yt": "lIVnx8koQ5s",
+    "s": 3545
+   },
+   {
+    "t": "Heyata Pêxember – 2",
+    "yt": "11CaXNENCdQ",
+    "s": 1734
+   },
+   {
+    "t": "Dostên Xwedê – 2",
+    "yt": "Oc8SoF7qZZ0",
+    "s": 946
+   },
+   {
+    "t": "Şêxê Zirav",
+    "yt": "mLSQ2ZJ2cx4",
+    "s": 1705
+   },
+   {
+    "t": "Rizgan û Nûrê",
+    "yt": "lTMpvJukTvg",
+    "s": 2902
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 3",
+    "yt": "NhnC6YLcpOI",
+    "s": 3648
+   },
+   {
+    "t": "Heyata Pêxember – 3",
+    "yt": "ew3Kgl3YqIY",
+    "s": 1809
+   },
+   {
+    "t": "Dostên Xwedê – 3",
+    "yt": "xe-iGJQRh_U",
+    "s": 937
+   },
+   {
+    "t": "Newala Xursê",
+    "yt": "P1wy_4-p_iI",
+    "s": 1363
+   },
+   {
+    "t": "Derwêşê Evdî",
+    "yt": "T9W1vE75YkQ",
+    "s": 2648
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 4",
+    "yt": "Em9-eRSDtR8",
+    "s": 3747
+   },
+   {
+    "t": "Heyata Pêxember – 4",
+    "yt": "p6gYdK-9wmM",
+    "s": 1874
+   },
+   {
+    "t": "Dostên Xwedê – 4",
+    "yt": "EItT1JVAI5g",
+    "s": 1027
+   },
+   {
+    "t": "Pîr Kureyş",
+    "yt": "UqcOXx_ULNo",
+    "s": 1483
+   },
+   {
+    "t": "Perîşan Xanim û Xelîl Beg - 2",
+    "yt": "iaHoLHZ6b5g",
+    "s": 3488
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 5",
+    "yt": "g_TW3iP7K_E",
+    "s": 3930
+   },
+   {
+    "t": "Heyata Pêxember – 5",
+    "yt": "45NbH0-Iwcs",
+    "s": 1821
+   },
+   {
+    "t": "Dostên Xwedê – 5",
+    "yt": "nLwGlenOr4Q",
+    "s": 959
+   },
+   {
+    "t": "Hespên Rehwan",
+    "yt": "hFZN2yD-nAk",
+    "s": 1664
+   },
+   {
+    "t": "Perîşan Xanim û Xelîl Beg -1",
+    "yt": "iSPpyUQXauM",
+    "s": 3787
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 6",
+    "yt": "_5gwoZeEeo4",
+    "s": 4008
+   },
+   {
+    "t": "Heyata Pêxember – 6",
+    "yt": "rNfh0SLzGqs",
+    "s": 1803
+   },
+   {
+    "t": "Dostên Xwedê – 6",
+    "yt": "H7_OVECueqU",
+    "s": 941
+   },
+   {
+    "t": "Devîya Fadıl",
+    "yt": "u1d1y-f9jZo",
+    "s": 1462
+   },
+   {
+    "t": "Metran Îsa",
+    "yt": "ThMlLr-1Uxs",
+    "s": 4726
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 7",
+    "yt": "kNnGAVGBits",
+    "s": 4070
+   },
+   {
+    "t": "Heyata Pêxember – 7",
+    "yt": "-_xkIpru_ao",
+    "s": 1804
+   },
+   {
+    "t": "Dostên Xwedê – 7",
+    "yt": "2uZl87ELKWQ",
+    "s": 924
+   },
+   {
+    "t": "Zivzik (Hinarên Zivzikê)",
+    "yt": "eGhwuWXB99w",
+    "s": 1458
+   },
+   {
+    "t": "Nêçîrvano",
+    "yt": "n5IoKESLPUM",
+    "s": 2804
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 8",
+    "yt": "2EF-d03Na-Q",
+    "s": 3993
+   },
+   {
+    "t": "Heyata Pêxember – 8",
+    "yt": "GBuy8ZyIVms",
+    "s": 1833
+   },
+   {
+    "t": "Dostên Xwedê – 8",
+    "yt": "Tkx-J4QcNYw",
+    "s": 935
+   },
+   {
+    "t": "Şaqul",
+    "yt": "u2thbYeR42A",
+    "s": 1592
+   },
+   {
+    "t": "Bêmal",
+    "yt": "XDAFtmu2MuU",
+    "s": 2007
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 9",
+    "yt": "-HhPuYgRtgY",
+    "s": 4068
+   },
+   {
+    "t": "Heyata Pêxember – 9",
+    "yt": "LHbNHEoH0GM",
+    "s": 1808
+   },
+   {
+    "t": "Dostên Xwedê – 9",
+    "yt": "twXNQ4zsM3U",
+    "s": 910
+   },
+   {
+    "t": "Mizgefta Xerabe",
+    "yt": "Y1eZyMmB4OU",
+    "s": 1568
+   },
+   {
+    "t": "Filîtê Quto",
+    "yt": "J9kZ2zJyd3U",
+    "s": 1616
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 10",
+    "yt": "TOhmUewMsBE",
+    "s": 4233
+   },
+   {
+    "t": "Heyata Pêxember – 10",
+    "yt": "KzHRes0_H7M",
+    "s": 1758
+   },
+   {
+    "t": "Dostên Xwedê – 10",
+    "yt": "iU3XJ35PMkY",
+    "s": 937
+   },
+   {
+    "t": "Lingên Bixêr",
+    "yt": "f6t3GMdvCx0",
+    "s": 1718
+   },
+   {
+    "t": "Sînanê Kirîv",
+    "yt": "IFwos74-eTE",
+    "s": 1542
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 11",
+    "yt": "dtrThdQ__eQ",
+    "s": 4073
+   },
+   {
+    "t": "Heyata Pêxember – 11",
+    "yt": "uILFOUVCk6Q",
+    "s": 1792
+   },
+   {
+    "t": "Dostên Xwedê – 11",
+    "yt": "1kVMwMd9QJo",
+    "s": 929
+   },
+   {
+    "t": "Bîranîna Tûrabdîn Seyîd Hemdîya",
+    "yt": "e2PwD6FM6ZY",
+    "s": 1961
+   },
+   {
+    "t": "Besna û Xelîl",
+    "yt": "rWJWvYkgVz4",
+    "s": 2933
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 12",
+    "yt": "QKKcHSKI5Fo",
+    "s": 3917
+   },
+   {
+    "t": "Heyata Pêxember – 12",
+    "yt": "9iBYJVxh-_Q",
+    "s": 1821
+   },
+   {
+    "t": "Dostên Xwedê – 12",
+    "yt": "_z8YjjlX9EA",
+    "s": 967
+   },
+   {
+    "t": "Bacinê",
+    "yt": "DhVQLmhiKAg",
+    "s": 1542
+   },
+   {
+    "t": "Hesenê Mala Mûsa",
+    "yt": "rDR8AZ0CQ6k",
+    "s": 1369
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 13",
+    "yt": "dadHonKdzRE",
+    "s": 3899
+   },
+   {
+    "t": "Heyata Pêxember – 13",
+    "yt": "NdlhGKgXniE",
+    "s": 1794
+   },
+   {
+    "t": "Dostên Xwedê – 13",
+    "yt": "SLXXmQ4i3Bk",
+    "s": 922
+   },
+   {
+    "t": "Milyaketên Qerejdaxê",
+    "yt": "OvJNUkPN1uU",
+    "s": 1798
+   },
+   {
+    "t": "Siyabend û Xecê",
+    "yt": "PDE7gqO4QcA",
+    "s": 2731
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 15",
+    "yt": "jZvGOk6QwFY",
+    "s": 4129
+   },
+   {
+    "t": "Heyata Pêxember – 14",
+    "yt": "7N-iVhuF7OE",
+    "s": 1794
+   },
+   {
+    "t": "Dostên Xwedê – 14",
+    "yt": "zYSH7_XlXCo",
+    "s": 950
+   },
+   {
+    "t": "ZÊWA GIRÊ ÊLIM (ALİM DAĞI BELGESELİ)",
+    "yt": "aiQLdDfTwQc",
+    "s": 1526
+   },
+   {
+    "t": "Îbo Begê Parsînî",
+    "yt": "xUYz6zGgD1E",
+    "s": 2337
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 16",
+    "yt": "e_s_UP4oAGo",
+    "s": 3866
+   },
+   {
+    "t": "Heyata Pêxember – 15",
+    "yt": "Q6mZtXgY56c",
+    "s": 1741
+   },
+   {
+    "t": "Dostên Xwedê – 15",
+    "yt": "VOveQnl7U3M",
+    "s": 917
+   },
+   {
+    "t": "DERMALE (BESİ)",
+    "yt": "G5X6PE_UoeE",
+    "s": 1509
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 17",
+    "yt": "9bbGn3BD7so",
+    "s": 3882
+   },
+   {
+    "t": "Heyata Pêxember – 16",
+    "yt": "fjJBjaGTA_s",
+    "s": 1745
+   },
+   {
+    "t": "EKPRÊSA BEHRA WANÊ BEŞA 2 (VAN GÖLÜ EXPRESİ)",
+    "yt": "Lfz_tv7deXM",
+    "s": 2688
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 18",
+    "yt": "vIRJXZZWSdI",
+    "s": 3893
+   },
+   {
+    "t": "Heyata Pêxember – 17",
+    "yt": "2nRhwrG1w7Y",
+    "s": 1839
+   },
+   {
+    "t": "Belgefîlma Diyadînê",
+    "yt": "WkduGDmwUwM",
+    "s": 2120
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 19",
+    "yt": "6jONtyX_zPo",
+    "s": 3880
+   },
+   {
+    "t": "Heyata Pêxember – 18",
+    "yt": "vv_rRoMk17g",
+    "s": 1814
+   },
+   {
+    "t": "Belgefîlma Perwariyê",
+    "yt": "4qvlUQnU5po",
+    "s": 2186
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 20",
+    "yt": "CD5MSAn_eFE",
+    "s": 4121
+   },
+   {
+    "t": "Heyata Pêxember – 19",
+    "yt": "Xsx1mPsc7ZA",
+    "s": 1775
+   },
+   {
+    "t": "BEREKETA AVÊ (SUYUN BEREKETÎ)",
+    "yt": "NFS34AzHZXg",
+    "s": 1869
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 21",
+    "yt": "fNxCgCahIFM",
+    "s": 3883
+   },
+   {
+    "t": "Heyata Pêxember – 20",
+    "yt": "8K_B9y3xpdI",
+    "s": 1771
+   },
+   {
+    "t": "GERMAVA AXAÇURÊ (KAPLICALAR)",
+    "yt": "OeBSgiYlIkY",
+    "s": 1471
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 22",
+    "yt": "5isIXRw4cFs",
+    "s": 3545
+   },
+   {
+    "t": "Heyata Pêxember – 21",
+    "yt": "O2EAMF_rRP8",
+    "s": 1812
+   },
+   {
+    "t": "Qamîşê Xelatê (AHLAT SAZLIKLARI)",
+    "yt": "c4LfTJ2cM5E",
+    "s": 1492
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 23",
+    "yt": "WS1aWFyB-zs",
+    "s": 3695
+   },
+   {
+    "t": "Heyata Pêxember – 22",
+    "yt": "5GlMGREHdeE",
+    "s": 1778
+   },
+   {
+    "t": "Şehram Nazeri",
+    "yt": "uivANdfyB-Q",
+    "s": 2727
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 24",
+    "yt": "nDVd4QU_8hw",
+    "s": 4707
+   },
+   {
+    "t": "Heyata Pêxember – 23",
+    "yt": "vpcGT1IxI9A",
+    "s": 1785
+   },
+   {
+    "t": "XALXALÎ (HALHAL)",
+    "yt": "9AxIfpuC024",
+    "s": 1584
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 25",
+    "yt": "3Augq8-dUr0",
+    "s": 4238
+   },
+   {
+    "t": "Heyata Pêxember – 24",
+    "yt": "Vx55jLjCCSY",
+    "s": 1741
+   },
+   {
+    "t": "BELGEFÎLMA SİRACEDDİN ÖZTOPRAK",
+    "yt": "iBQeD59FweI",
+    "s": 1946
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 26",
+    "yt": "CvOz_JN11Og",
+    "s": 4931
+   },
+   {
+    "t": "Heyata Pêxember – 25",
+    "yt": "Kk-zVvwF0jk",
+    "s": 1769
+   },
+   {
+    "t": "BELGEFÎLMA ÇAVÊN LI RÊ  (YOLUNU GÖZLERKEN)",
+    "yt": "kSh03HT_sQs",
+    "s": 2072
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 27",
+    "yt": "gQJdssRvNgE",
+    "s": 4810
+   },
+   {
+    "t": "Heyata Pêxember – 26",
+    "yt": "GfF_wY9p9EQ",
+    "s": 1652
+   },
+   {
+    "t": "ÇÎROKA MAMOSTEYÊ COTKAR (BİR ÖĞRETMENİN SIRADIŞI HİKAYESİ)",
+    "yt": "TwIGudjhbxs",
+    "s": 1235
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 28",
+    "yt": "ZT4_3ISAADg",
+    "s": 4060
+   },
+   {
+    "t": "Heyata Pêxember – 27",
+    "yt": "F1-dmbvcsDI",
+    "s": 1725
+   },
+   {
+    "t": "Ekspêresa Behra Vanê - Beşa1.",
+    "yt": "AZC5MW3pgfE",
+    "s": 2655
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 29",
+    "yt": "XMlvM2oQbJw",
+    "s": 4307
+   },
+   {
+    "t": "Heyata Pêxember – 28",
+    "yt": "doNwPVukwjU",
+    "s": 1774
+   },
+   {
+    "t": "JÎYANA REŞ Û SPÎ (SİYAH BEYAZ YAŞAM)",
+    "yt": "2Le-L3VscjM",
+    "s": 1691
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 30",
+    "yt": "kfPu9kJVa0A",
+    "s": 4327
+   },
+   {
+    "t": "Heyata Pêxember – 29",
+    "yt": "DZqKWKRfcrY",
+    "s": 1753
+   },
+   {
+    "t": "ŞULE YÜKSEL ŞENLER BELGESELİ (TÜRKÇE ALTYAZILI)",
+    "yt": "ksmxb3-ppfU",
+    "s": 1806
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 31",
+    "yt": "V43MYVwm-nw",
+    "s": 4600
+   },
+   {
+    "t": "Fevziye Nuroğlu Belgeseli (Türkçe)",
+    "yt": "BH0x8atrfAM",
+    "s": 2321
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 32",
+    "yt": "0ecNr7ZySSk",
+    "s": 4629
+   },
+   {
+    "t": "ELIYÊ EVDILREHMAN",
+    "yt": "l-X8fwaAtuo",
+    "s": 3210
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 33",
+    "yt": "114jnI5XAvI",
+    "s": 4516
+   },
+   {
+    "t": "ELIYÊ EVDILREHMAN",
+    "yt": "l-X8fwaAtuo",
+    "s": 3210
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 34",
+    "yt": "Lt0HLrWDBBI",
+    "s": 4566
+   },
+   {
+    "t": "BERBANG (ŞAFAK)",
+    "yt": "X2lGYv7HTlU",
+    "s": 4039
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 35",
+    "yt": "YJklkL4iKuA",
+    "s": 4640
+   },
+   {
+    "t": "ÇÎROKA SÛRÊ (SURUN HİKAYESİ)",
+    "yt": "-a7jhPuCo78",
+    "s": 1888
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 36",
+    "yt": "jtotWXJNzfY",
+    "s": 4959
+   },
+   {
+    "t": "GEZO",
+    "yt": "wZDSORJd2Yc",
+    "s": 1113
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 37",
+    "yt": "vY11tZS7NJw",
+    "s": 4452
+   },
+   {
+    "t": "DEMA MEHSERE (BAĞ BOZUMU)",
+    "yt": "Hr5Nc49m3GY",
+    "s": 1608
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 38",
+    "yt": "hily3VXCArU",
+    "s": 4409
+   },
+   {
+    "t": "BELGEFÎLMA ŞULE YÜKSEL ŞENLER(ŞULE YÜKSEL ŞENLER BELGESELİ)",
+    "yt": "sN8zxwZIi5U",
+    "s": 1854
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 39",
+    "yt": "03QdayFmnlo",
+    "s": 4532
+   },
+   {
+    "t": "Belgefîlma Şêx Xelîl Serdefî",
+    "yt": "XUfSM9jJZ98",
+    "s": 1787
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 40",
+    "yt": "o46c3pRY2B8",
+    "s": 5687
+   },
+   {
+    "t": "BELGEFÎLMA MUSTAFA UZAN (MUSTAFA UZAN BELGESELİ)",
+    "yt": "UdHuYuXNPMI",
+    "s": 1824
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 41",
+    "yt": "7behNnTSiB4",
+    "s": 4932
+   },
+   {
+    "t": "Belgefîlma Naci Orhan",
+    "yt": "ObTW2WHkH6M",
+    "s": 3334
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 42",
+    "yt": "aTfGqyCljqA",
+    "s": 5170
+   },
+   {
+    "t": "MEHMET AKİF ERSOY BELGESELİ",
+    "yt": "oEpTSIz1udg",
+    "s": 1705
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 43",
+    "yt": "b1MKA0wTbAU",
+    "s": 4767
+   },
+   {
+    "t": "FEVZİYE NUROĞLU",
+    "yt": "sDK3nDVDN8g",
+    "s": 2318
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 44",
+    "yt": "sBrlpfd5ISM",
+    "s": 6290
+   },
+   {
+    "t": "KIRKIŞLA (GUNDÊ QEREQIŞLE)",
+    "yt": "9uepLG7oG3o",
+    "s": 3560
+   }
+  ],
+  "rezefilm": [
+   {
+    "t": "Yunus Emre (kurdî) – 1",
+    "yt": "PYfeOqqINsM",
+    "s": 3350
+   },
+   {
+    "t": "Diriliş Ertuğrul – 1",
+    "yt": "xmxOGEEdI7U",
+    "s": 7602
+   },
+   {
+    "t": "Mehmed – 1",
+    "yt": "S76TuoUjZDg",
+    "s": 9765
+   },
+   {
+    "t": "Alparslan – 1",
+    "yt": "1L6WHxYLacM",
+    "s": 10483
+   },
+   {
+    "t": "Uyanış – 1",
+    "yt": "l7-I-RsZixM",
+    "s": 9815
+   },
+   {
+    "t": "Payitaht – 1",
+    "yt": "MyNz3YvSEhk",
+    "s": 7856
+   },
+   {
+    "t": "Kızıl Elma – 1",
+    "yt": "0NxdY7_eDY4",
+    "s": 6613
+   },
+   {
+    "t": "Yunus Emre – 1",
+    "yt": "ANayfUkfV-s",
+    "s": 3405
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 2",
+    "yt": "lIVnx8koQ5s",
+    "s": 3545
+   },
+   {
+    "t": "Diriliş Ertuğrul – 2",
+    "yt": "FV9lbgAqzWs",
+    "s": 7065
+   },
+   {
+    "t": "Mehmed – 2",
+    "yt": "2MGCE6BAk6U",
+    "s": 8740
+   },
+   {
+    "t": "Alparslan – 2",
+    "yt": "RM6pTsrjWgw",
+    "s": 9740
+   },
+   {
+    "t": "Uyanış – 2",
+    "yt": "u3WhldYj7N0",
+    "s": 7642
+   },
+   {
+    "t": "Payitaht – 2",
+    "yt": "jMyQGd5Q7qA",
+    "s": 8920
+   },
+   {
+    "t": "Kızıl Elma – 2",
+    "yt": "zWZDecE2njM",
+    "s": 6561
+   },
+   {
+    "t": "Yunus Emre – 2",
+    "yt": "pKCB5Z_lfvs",
+    "s": 3601
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 3",
+    "yt": "NhnC6YLcpOI",
+    "s": 3648
+   },
+   {
+    "t": "Diriliş Ertuğrul – 3",
+    "yt": "MU7WYa5PtTU",
+    "s": 6621
+   },
+   {
+    "t": "Mehmed – 3",
+    "yt": "XCCsFlA0-v8",
+    "s": 8344
+   },
+   {
+    "t": "Alparslan – 3",
+    "yt": "Uhugpk60a0s",
+    "s": 7720
+   },
+   {
+    "t": "Uyanış – 3",
+    "yt": "FQjj5q5utcI",
+    "s": 9097
+   },
+   {
+    "t": "Payitaht – 3",
+    "yt": "by7hPdj2uyk",
+    "s": 8255
+   },
+   {
+    "t": "Kızıl Elma – 3",
+    "yt": "paQSXY5Z5iE",
+    "s": 5157
+   },
+   {
+    "t": "Yunus Emre – 3",
+    "yt": "dSus3mRIFa4",
+    "s": 3705
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 4",
+    "yt": "Em9-eRSDtR8",
+    "s": 3747
+   },
+   {
+    "t": "Diriliş Ertuğrul – 4",
+    "yt": "ERW0Qg85bXU",
+    "s": 7218
+   },
+   {
+    "t": "Mehmed – 4",
+    "yt": "iqQ-IDR2L2Y",
+    "s": 8465
+   },
+   {
+    "t": "Alparslan – 4",
+    "yt": "1pwRDgq5aiE",
+    "s": 7927
+   },
+   {
+    "t": "Uyanış – 4",
+    "yt": "ZuNJ2RxrjNg",
+    "s": 7899
+   },
+   {
+    "t": "Payitaht – 4",
+    "yt": "VC6g-8DcxZU",
+    "s": 7819
+   },
+   {
+    "t": "Kızıl Elma – 4",
+    "yt": "cK-3Zr4cOMA",
+    "s": 6750
+   },
+   {
+    "t": "Yunus Emre – 4",
+    "yt": "HgJOIe2JL1E",
+    "s": 3802
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 5",
+    "yt": "g_TW3iP7K_E",
+    "s": 3930
+   },
+   {
+    "t": "Diriliş Ertuğrul – 5",
+    "yt": "uTi3hpn5FNw",
+    "s": 6162
+   },
+   {
+    "t": "Mehmed – 5",
+    "yt": "4bmCx3oObSs",
+    "s": 8287
+   },
+   {
+    "t": "Alparslan – 5",
+    "yt": "71b0puDfGpc",
+    "s": 7788
+   },
+   {
+    "t": "Uyanış – 5",
+    "yt": "PSSiDjDuK5Y",
+    "s": 7964
+   },
+   {
+    "t": "Payitaht – 5",
+    "yt": "EaHuTAURpb0",
+    "s": 8223
+   },
+   {
+    "t": "Kızıl Elma – 5",
+    "yt": "jSMJqWMVYiw",
+    "s": 6320
+   },
+   {
+    "t": "Yunus Emre – 5",
+    "yt": "wH_m3D3CI8Q",
+    "s": 3985
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 6",
+    "yt": "_5gwoZeEeo4",
+    "s": 4008
+   },
+   {
+    "t": "Diriliş Ertuğrul – 6",
+    "yt": "oU7iSDyYFAg",
+    "s": 5453
+   },
+   {
+    "t": "Mehmed – 6",
+    "yt": "h2a3pyVm1sc",
+    "s": 8744
+   },
+   {
+    "t": "Alparslan – 6",
+    "yt": "04OUQ16Y7MI",
+    "s": 7791
+   },
+   {
+    "t": "Uyanış – 6",
+    "yt": "lmhMUuHnGe0",
+    "s": 8032
+   },
+   {
+    "t": "Payitaht – 6",
+    "yt": "DQsvS5UZ3x8",
+    "s": 8437
+   },
+   {
+    "t": "Kızıl Elma – 6",
+    "yt": "uuE30lgYBFQ",
+    "s": 6246
+   },
+   {
+    "t": "Yunus Emre – 6",
+    "yt": "AW3qjsCsOGg",
+    "s": 4063
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 7",
+    "yt": "kNnGAVGBits",
+    "s": 4070
+   },
+   {
+    "t": "Diriliş Ertuğrul – 7",
+    "yt": "yi5mopWCqqE",
+    "s": 6957
+   },
+   {
+    "t": "Mehmed – 7",
+    "yt": "NNaWxNEvWBg",
+    "s": 9010
+   },
+   {
+    "t": "Alparslan – 7",
+    "yt": "XYIDAcYUhM0",
+    "s": 8148
+   },
+   {
+    "t": "Uyanış – 7",
+    "yt": "Y3Lb1tAW4V8",
+    "s": 9167
+   },
+   {
+    "t": "Payitaht – 7",
+    "yt": "A12MIfyszoc",
+    "s": 8370
+   },
+   {
+    "t": "Kızıl Elma – 7",
+    "yt": "moK7vMH30gs",
+    "s": 6878
+   },
+   {
+    "t": "Yunus Emre – 7",
+    "yt": "qMJaa79jhP4",
+    "s": 4126
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 8",
+    "yt": "2EF-d03Na-Q",
+    "s": 3993
+   },
+   {
+    "t": "Diriliş Ertuğrul – 8",
+    "yt": "eMyRSlg7Whw",
+    "s": 6552
+   },
+   {
+    "t": "Mehmed – 8",
+    "yt": "oP1g6H3afsw",
+    "s": 9142
+   },
+   {
+    "t": "Alparslan – 8",
+    "yt": "XQFRBELdjog",
+    "s": 8816
+   },
+   {
+    "t": "Uyanış – 8",
+    "yt": "Q2BrEbpc0_0",
+    "s": 9420
+   },
+   {
+    "t": "Payitaht – 8",
+    "yt": "X5y5_JSTZs4",
+    "s": 8598
+   },
+   {
+    "t": "Kızıl Elma – 8",
+    "yt": "BZo6ChJriZY",
+    "s": 5785
+   },
+   {
+    "t": "Yunus Emre – 8",
+    "yt": "uxjPQe4xisU",
+    "s": 3855
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 9",
+    "yt": "-HhPuYgRtgY",
+    "s": 4068
+   },
+   {
+    "t": "Diriliş Ertuğrul – 9",
+    "yt": "mVsNDLocOcw",
+    "s": 7317
+   },
+   {
+    "t": "Mehmed – 9",
+    "yt": "HG3VyhCgY9k",
+    "s": 9008
+   },
+   {
+    "t": "Alparslan – 9",
+    "yt": "zXx2EGu4QMM",
+    "s": 8509
+   },
+   {
+    "t": "Uyanış – 9",
+    "yt": "eGdk0Y9mUFE",
+    "s": 8726
+   },
+   {
+    "t": "Payitaht – 9",
+    "yt": "KIFn2tp_U18",
+    "s": 8786
+   },
+   {
+    "t": "Kızıl Elma – 9",
+    "yt": "csYcSvHe4Yk",
+    "s": 6671
+   },
+   {
+    "t": "Yunus Emre – 9",
+    "yt": "Ao9UdtrpHPY",
+    "s": 4123
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 10",
+    "yt": "TOhmUewMsBE",
+    "s": 4233
+   },
+   {
+    "t": "Diriliş Ertuğrul – 10",
+    "yt": "EBcFqUaTjuE",
+    "s": 7046
+   },
+   {
+    "t": "Mehmed – 10",
+    "yt": "-Igp-TM1MOw",
+    "s": 9033
+   },
+   {
+    "t": "Alparslan – 10",
+    "yt": "pQuES9C7SfE",
+    "s": 8269
+   },
+   {
+    "t": "Uyanış – 10",
+    "yt": "HqbGj0T9X9k",
+    "s": 8737
+   },
+   {
+    "t": "Payitaht – 10",
+    "yt": "TWl56M558is",
+    "s": 9175
+   },
+   {
+    "t": "Kızıl Elma – 10",
+    "yt": "TsHUZO3khYQ",
+    "s": 6269
+   },
+   {
+    "t": "Yunus Emre – 10",
+    "yt": "pRXhFq5VR4A",
+    "s": 4288
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 11",
+    "yt": "dtrThdQ__eQ",
+    "s": 4073
+   },
+   {
+    "t": "Diriliş Ertuğrul – 11",
+    "yt": "Aan5Kbs2sCg",
+    "s": 7370
+   },
+   {
+    "t": "Mehmed – 11",
+    "yt": "Keu9bhXUMqw",
+    "s": 9065
+   },
+   {
+    "t": "Alparslan – 11",
+    "yt": "-UFZaQ5z5I4",
+    "s": 8088
+   },
+   {
+    "t": "Uyanış – 11",
+    "yt": "x5JmlMGnE7M",
+    "s": 8672
+   },
+   {
+    "t": "Payitaht – 11",
+    "yt": "LrXz5Fh9z1M",
+    "s": 8102
+   },
+   {
+    "t": "Kızıl Elma – 11",
+    "yt": "qdrMhUZZhv4",
+    "s": 6790
+   },
+   {
+    "t": "Yunus Emre – 11",
+    "yt": "r3aZUxOm8XE",
+    "s": 4129
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 12",
+    "yt": "QKKcHSKI5Fo",
+    "s": 3917
+   },
+   {
+    "t": "Diriliş Ertuğrul – 12",
+    "yt": "DKANmGjcWlg",
+    "s": 7352
+   },
+   {
+    "t": "Mehmed – 12",
+    "yt": "kCAPLefhGaE",
+    "s": 8188
+   },
+   {
+    "t": "Alparslan – 12",
+    "yt": "VwKHkNhA7Ps",
+    "s": 8106
+   },
+   {
+    "t": "Uyanış – 12",
+    "yt": "njYcYQomF6Y",
+    "s": 8400
+   },
+   {
+    "t": "Payitaht – 12",
+    "yt": "xqo6GbZ-cx8",
+    "s": 8150
+   },
+   {
+    "t": "Kızıl Elma – 12",
+    "yt": "YE2XgxBrZvg",
+    "s": 5029
+   },
+   {
+    "t": "Yunus Emre – 12",
+    "yt": "vHdBYLZWrbk",
+    "s": 3973
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 13",
+    "yt": "dadHonKdzRE",
+    "s": 3899
+   },
+   {
+    "t": "Diriliş Ertuğrul – 13",
+    "yt": "Q3IKlv0hWDE",
+    "s": 6919
+   },
+   {
+    "t": "Mehmed – 13",
+    "yt": "nigRksMFZsM",
+    "s": 8487
+   },
+   {
+    "t": "Alparslan – 13",
+    "yt": "BZNMexXZfrU",
+    "s": 8369
+   },
+   {
+    "t": "Uyanış – 13",
+    "yt": "NjlcDjMMl_s",
+    "s": 8627
+   },
+   {
+    "t": "Payitaht – 13",
+    "yt": "DOh7PbWwTUg",
+    "s": 8340
+   },
+   {
+    "t": "Kızıl Elma – 13",
+    "yt": "6XZ1pLH2cfk",
+    "s": 6544
+   },
+   {
+    "t": "Yunus Emre – 13",
+    "yt": "2J-twKV39OI",
+    "s": 3954
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 15",
+    "yt": "jZvGOk6QwFY",
+    "s": 4129
+   },
+   {
+    "t": "Diriliş Ertuğrul – 14",
+    "yt": "I4FRxqe9NbU",
+    "s": 6801
+   },
+   {
+    "t": "Mehmed – 14",
+    "yt": "onpeXhTTSYo",
+    "s": 8178
+   },
+   {
+    "t": "Alparslan – 14",
+    "yt": "GyUwABNB570",
+    "s": 8225
+   },
+   {
+    "t": "Uyanış – 14",
+    "yt": "UEunHf8A2_E",
+    "s": 9132
+   },
+   {
+    "t": "Payitaht – 14",
+    "yt": "qmq5_XtbSjA",
+    "s": 8220
+   },
+   {
+    "t": "Kızıl Elma – 14",
+    "yt": "2pYgoHu75LU",
+    "s": 6972
+   },
+   {
+    "t": "Yunus Emre – 14",
+    "yt": "ivhhIXFO1yc",
+    "s": 4065
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 16",
+    "yt": "e_s_UP4oAGo",
+    "s": 3866
+   },
+   {
+    "t": "Diriliş Ertuğrul – 15",
+    "yt": "8Hl-iiWT3dI",
+    "s": 6580
+   },
+   {
+    "t": "Mehmed – 15",
+    "yt": "vifdxQwVFyo",
+    "s": 8503
+   },
+   {
+    "t": "Alparslan – 15",
+    "yt": "jdYf-tLrTSo",
+    "s": 8877
+   },
+   {
+    "t": "Uyanış – 15",
+    "yt": "L1-ANt-3Y3E",
+    "s": 8585
+   },
+   {
+    "t": "Payitaht – 15",
+    "yt": "WgeCRoOd95w",
+    "s": 8094
+   },
+   {
+    "t": "Kızıl Elma – 15",
+    "yt": "k6tF_-CGtnA",
+    "s": 5885
+   },
+   {
+    "t": "Yunus Emre – 15",
+    "yt": "dkR91mG8dCM",
+    "s": 4185
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 17",
+    "yt": "9bbGn3BD7so",
+    "s": 3882
+   },
+   {
+    "t": "Diriliş Ertuğrul – 16",
+    "yt": "EG4t4qI-uek",
+    "s": 6433
+   },
+   {
+    "t": "Mehmed – 16",
+    "yt": "U_UGHLh1ssA",
+    "s": 9838
+   },
+   {
+    "t": "Alparslan – 16",
+    "yt": "6QmhPj85ZLc",
+    "s": 8784
+   },
+   {
+    "t": "Uyanış – 16",
+    "yt": "Ox_c34N-T_o",
+    "s": 9295
+   },
+   {
+    "t": "Payitaht – 16",
+    "yt": "hrkOr2qubF0",
+    "s": 8631
+   },
+   {
+    "t": "Kızıl Elma – 16",
+    "yt": "GfH0QPW6Bjo",
+    "s": 5866
+   },
+   {
+    "t": "Yunus Emre – 16",
+    "yt": "uT4Xwx_cRTM",
+    "s": 3924
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 18",
+    "yt": "vIRJXZZWSdI",
+    "s": 3893
+   },
+   {
+    "t": "Diriliş Ertuğrul – 17",
+    "yt": "Ac4VrJBkxTk",
+    "s": 7071
+   },
+   {
+    "t": "Mehmed – 17",
+    "yt": "Yxn0hDIG5q8",
+    "s": 8185
+   },
+   {
+    "t": "Alparslan – 17",
+    "yt": "ayhmFfFHmGo",
+    "s": 8465
+   },
+   {
+    "t": "Uyanış – 17",
+    "yt": "CQ5M0X2SZBk",
+    "s": 9236
+   },
+   {
+    "t": "Payitaht – 17",
+    "yt": "Jav7FyzlsHg",
+    "s": 10621
+   },
+   {
+    "t": "Kızıl Elma – 17",
+    "yt": "HnW4ayR0ecM",
+    "s": 5438
+   },
+   {
+    "t": "Yunus Emre – 17",
+    "yt": "3Cve6iMbibM",
+    "s": 3937
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 19",
+    "yt": "6jONtyX_zPo",
+    "s": 3880
+   },
+   {
+    "t": "Diriliş Ertuğrul – 18",
+    "yt": "vpEKCZGtmtM",
+    "s": 7613
+   },
+   {
+    "t": "Mehmed – 18",
+    "yt": "GjUs2uzjVfY",
+    "s": 8601
+   },
+   {
+    "t": "Alparslan – 18",
+    "yt": "J72czn0LFe8",
+    "s": 8268
+   },
+   {
+    "t": "Uyanış – 18",
+    "yt": "k_N65DHoaw4",
+    "s": 9250
+   },
+   {
+    "t": "Payitaht – 18",
+    "yt": "gDCOc1u-ToQ",
+    "s": 6695
+   },
+   {
+    "t": "Kızıl Elma – 18",
+    "yt": "t6i3WPvWAyM",
+    "s": 5685
+   },
+   {
+    "t": "Yunus Emre – 18",
+    "yt": "jt5EBpbo72o",
+    "s": 3949
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 20",
+    "yt": "CD5MSAn_eFE",
+    "s": 4121
+   },
+   {
+    "t": "Diriliş Ertuğrul – 19",
+    "yt": "ix3-T9ISW30",
+    "s": 7323
+   },
+   {
+    "t": "Mehmed – 19",
+    "yt": "Lm43jvoR2jM",
+    "s": 8599
+   },
+   {
+    "t": "Alparslan – 19",
+    "yt": "TYJ6BGnteyU",
+    "s": 8416
+   },
+   {
+    "t": "Uyanış – 19",
+    "yt": "nwOu4vQEQfo",
+    "s": 8917
+   },
+   {
+    "t": "Payitaht – 19",
+    "yt": "HHXakMF_Uu8",
+    "s": 8103
+   },
+   {
+    "t": "Kızıl Elma – 19",
+    "yt": "jiGXL4dZMeE",
+    "s": 5953
+   },
+   {
+    "t": "Yunus Emre – 19",
+    "yt": "dZYzU_VqKOQ",
+    "s": 3936
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 21",
+    "yt": "fNxCgCahIFM",
+    "s": 3883
+   },
+   {
+    "t": "Diriliş Ertuğrul – 20",
+    "yt": "mJdGCmt88n8",
+    "s": 7260
+   },
+   {
+    "t": "Mehmed – 20",
+    "yt": "ErpFquumDdo",
+    "s": 7813
+   },
+   {
+    "t": "Alparslan – 20",
+    "yt": "YptEpGBb-Qg",
+    "s": 9017
+   },
+   {
+    "t": "Uyanış – 20",
+    "yt": "ZtuHMy-52L4",
+    "s": 9259
+   },
+   {
+    "t": "Payitaht – 20",
+    "yt": "3-MhRD0WKQI",
+    "s": 10906
+   },
+   {
+    "t": "Kızıl Elma – 20",
+    "yt": "lPVKoQPqvaY",
+    "s": 5170
+   },
+   {
+    "t": "Yunus Emre – 20",
+    "yt": "-IYQtf4H24w",
+    "s": 4140
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 22",
+    "yt": "5isIXRw4cFs",
+    "s": 3545
+   },
+   {
+    "t": "Diriliş Ertuğrul – 21",
+    "yt": "G_D5MDX2FKU",
+    "s": 7381
+   },
+   {
+    "t": "Mehmed – 21",
+    "yt": "c4cl0RXUqsc",
+    "s": 8375
+   },
+   {
+    "t": "Alparslan – 21",
+    "yt": "8ZTeN6omfFM",
+    "s": 9201
+   },
+   {
+    "t": "Uyanış – 21",
+    "yt": "Oo06EWfWc-U",
+    "s": 8617
+   },
+   {
+    "t": "Payitaht – 21",
+    "yt": "bQYp0iqSuTM",
+    "s": 10379
+   },
+   {
+    "t": "Kızıl Elma – 21",
+    "yt": "YtWr8Tfg7PA",
+    "s": 5453
+   },
+   {
+    "t": "Yunus Emre – 21",
+    "yt": "4qsEia-OfQM",
+    "s": 3939
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 23",
+    "yt": "WS1aWFyB-zs",
+    "s": 3695
+   },
+   {
+    "t": "Diriliş Ertuğrul – 22",
+    "yt": "t_uUejTZdTk",
+    "s": 6355
+   },
+   {
+    "t": "Mehmed – 22",
+    "yt": "lgGzEJsVMyM",
+    "s": 8518
+   },
+   {
+    "t": "Alparslan – 22",
+    "yt": "rZA-zs_9FJM",
+    "s": 8415
+   },
+   {
+    "t": "Uyanış – 22",
+    "yt": "BBbjQQ7b_U0",
+    "s": 8806
+   },
+   {
+    "t": "Payitaht – 22",
+    "yt": "FNxbalzvFdw",
+    "s": 8992
+   },
+   {
+    "t": "Kızıl Elma – 22",
+    "yt": "ZRghm0DNQtM",
+    "s": 6177
+   },
+   {
+    "t": "Yunus Emre – 22",
+    "yt": "oW1NFpvZaxQ",
+    "s": 3596
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 24",
+    "yt": "nDVd4QU_8hw",
+    "s": 4707
+   },
+   {
+    "t": "Diriliş Ertuğrul – 23",
+    "yt": "dcrVJoX_sTE",
+    "s": 8293
+   },
+   {
+    "t": "Mehmed – 23",
+    "yt": "0Bsd3lW1Aoo",
+    "s": 8506
+   },
+   {
+    "t": "Alparslan – 23",
+    "yt": "-GdsTMYlJFw",
+    "s": 8006
+   },
+   {
+    "t": "Uyanış – 23",
+    "yt": "vIfA33tyP_M",
+    "s": 8970
+   },
+   {
+    "t": "Payitaht – 23",
+    "yt": "7yICfFJEGOo",
+    "s": 9488
+   },
+   {
+    "t": "Kızıl Elma – 23",
+    "yt": "V-qqACuZpE4",
+    "s": 7349
+   },
+   {
+    "t": "Yunus Emre – 23",
+    "yt": "2Z7_rFN2TPo",
+    "s": 3794
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 25",
+    "yt": "3Augq8-dUr0",
+    "s": 4238
+   },
+   {
+    "t": "Diriliş Ertuğrul – 24",
+    "yt": "mok_INi9NJk",
+    "s": 7272
+   },
+   {
+    "t": "Mehmed – 24",
+    "yt": "4U6qrImMglk",
+    "s": 8351
+   },
+   {
+    "t": "Alparslan – 24",
+    "yt": "KXUYhyd-xWI",
+    "s": 8312
+   },
+   {
+    "t": "Uyanış – 24",
+    "yt": "yrTOob74iW0",
+    "s": 8737
+   },
+   {
+    "t": "Payitaht – 24",
+    "yt": "XfyjagGQ0R8",
+    "s": 9260
+   },
+   {
+    "t": "Kızıl Elma – 24",
+    "yt": "t6nTT4zSNsY",
+    "s": 7296
+   },
+   {
+    "t": "Yunus Emre – 24",
+    "yt": "nFJITGglTp4",
+    "s": 4809
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 26",
+    "yt": "CvOz_JN11Og",
+    "s": 4931
+   },
+   {
+    "t": "Diriliş Ertuğrul – 25",
+    "yt": "rwHGhly8CB0",
+    "s": 7072
+   },
+   {
+    "t": "Mehmed – 25",
+    "yt": "MVNf5va6c6Q",
+    "s": 8075
+   },
+   {
+    "t": "Alparslan – 25",
+    "yt": "_cf6gWwijxA",
+    "s": 8036
+   },
+   {
+    "t": "Uyanış – 25",
+    "yt": "UivB2PSVtoQ",
+    "s": 8928
+   },
+   {
+    "t": "Payitaht – 25",
+    "yt": "H33w0TLU0Ek",
+    "s": 10190
+   },
+   {
+    "t": "Kızıl Elma – 25",
+    "yt": "GY3am2Iav0w",
+    "s": 6604
+   },
+   {
+    "t": "Yunus Emre – 25",
+    "yt": "8gW19LpXYkI",
+    "s": 4343
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 27",
+    "yt": "gQJdssRvNgE",
+    "s": 4810
+   },
+   {
+    "t": "Diriliş Ertuğrul – 26",
+    "yt": "IsjBjAePC7I",
+    "s": 7582
+   },
+   {
+    "t": "Mehmed – 26",
+    "yt": "269qZV-zqfw",
+    "s": 8526
+   },
+   {
+    "t": "Alparslan – 26",
+    "yt": "RRYxPoecDXY",
+    "s": 8052
+   },
+   {
+    "t": "Uyanış – 26",
+    "yt": "UakJcPuvba8",
+    "s": 8772
+   },
+   {
+    "t": "Payitaht – 26",
+    "yt": "HQ2maBDNH-Q",
+    "s": 10627
+   },
+   {
+    "t": "Kızıl Elma – 26",
+    "yt": "vo5J8RIglvg",
+    "s": 6106
+   },
+   {
+    "t": "Yunus Emre – 26",
+    "yt": "F26pkRVjPt4",
+    "s": 5036
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 28",
+    "yt": "ZT4_3ISAADg",
+    "s": 4060
+   },
+   {
+    "t": "Diriliş Ertuğrul – 27",
+    "yt": "75j1lS-H1W8",
+    "s": 7143
+   },
+   {
+    "t": "Mehmed – 27",
+    "yt": "nTVpWE22Mwo",
+    "s": 8508
+   },
+   {
+    "t": "Alparslan – 27",
+    "yt": "jkDWTIL5isM",
+    "s": 7909
+   },
+   {
+    "t": "Uyanış – 27",
+    "yt": "FGg6mjatDRc",
+    "s": 8737
+   },
+   {
+    "t": "Payitaht – 27",
+    "yt": "2gBysbdGEi8",
+    "s": 10734
+   },
+   {
+    "t": "Kızıl Elma – 27",
+    "yt": "gQq6FdQAO5g",
+    "s": 5404
+   },
+   {
+    "t": "Yunus Emre – 27",
+    "yt": "mqhuf-70wCE",
+    "s": 4927
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 29",
+    "yt": "XMlvM2oQbJw",
+    "s": 4307
+   },
+   {
+    "t": "Diriliş Ertuğrul – 28",
+    "yt": "PQNaucP-od4",
+    "s": 7119
+   },
+   {
+    "t": "Mehmed – 28",
+    "yt": "egz7wawWczI",
+    "s": 8841
+   },
+   {
+    "t": "Alparslan – 28",
+    "yt": "3fisFRMU0_c",
+    "s": 8973
+   },
+   {
+    "t": "Uyanış – 28",
+    "yt": "8o-wrfn1mTU",
+    "s": 8696
+   },
+   {
+    "t": "Payitaht – 28",
+    "yt": "eE_F-eQK7NE",
+    "s": 10246
+   },
+   {
+    "t": "Kızıl Elma – 28",
+    "yt": "9mFEnjvJUPU",
+    "s": 5416
+   },
+   {
+    "t": "Yunus Emre – 28",
+    "yt": "ZnHVLepC9mM",
+    "s": 4151
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 30",
+    "yt": "kfPu9kJVa0A",
+    "s": 4327
+   },
+   {
+    "t": "Diriliş Ertuğrul – 29",
+    "yt": "euezokOTUuA",
+    "s": 7370
+   },
+   {
+    "t": "Mehmed – 29",
+    "yt": "ahPPUo40k5Y",
+    "s": 8613
+   },
+   {
+    "t": "Alparslan – 29",
+    "yt": "h8LvJIdtmzU",
+    "s": 8219
+   },
+   {
+    "t": "Uyanış – 29",
+    "yt": "O3UzJhyjDc8",
+    "s": 8636
+   },
+   {
+    "t": "Payitaht – 29",
+    "yt": "4IoEbaZzOns",
+    "s": 9958
+   },
+   {
+    "t": "Yunus Emre – 29",
+    "yt": "suB3NoVoclA",
+    "s": 4403
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 31",
+    "yt": "V43MYVwm-nw",
+    "s": 4600
+   },
+   {
+    "t": "Diriliş Ertuğrul – 30",
+    "yt": "YAebpOSWzAY",
+    "s": 6957
+   },
+   {
+    "t": "Mehmed – 30",
+    "yt": "DbKE5G-Vk6k",
+    "s": 7827
+   },
+   {
+    "t": "Alparslan – 30",
+    "yt": "SI6UfVJerYE",
+    "s": 8045
+   },
+   {
+    "t": "Uyanış – 30",
+    "yt": "yfugC2KIfXM",
+    "s": 8680
+   },
+   {
+    "t": "Payitaht – 30",
+    "yt": "mQY3szn17O8",
+    "s": 10431
+   },
+   {
+    "t": "Yunus Emre – 30",
+    "yt": "ADaoxotvMBE",
+    "s": 4423
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 32",
+    "yt": "0ecNr7ZySSk",
+    "s": 4629
+   },
+   {
+    "t": "Diriliş Ertuğrul – 31",
+    "yt": "yxnF_xtrovk",
+    "s": 7155
+   },
+   {
+    "t": "Mehmed – 31",
+    "yt": "i6HcBjH4Rsc",
+    "s": 9216
+   },
+   {
+    "t": "Alparslan – 31",
+    "yt": "TMWeduZ5c1c",
+    "s": 8603
+   },
+   {
+    "t": "Uyanış – 31",
+    "yt": "H-PkrUW2Tf0",
+    "s": 8501
+   },
+   {
+    "t": "Payitaht – 31",
+    "yt": "nSHSS2mQ1yg",
+    "s": 10203
+   },
+   {
+    "t": "Yunus Emre – 31",
+    "yt": "JjhqWoj08nE",
+    "s": 4729
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 33",
+    "yt": "114jnI5XAvI",
+    "s": 4516
+   },
+   {
+    "t": "Diriliş Ertuğrul – 32",
+    "yt": "zcRO2ojHA4o",
+    "s": 7118
+   },
+   {
+    "t": "Mehmed – 32",
+    "yt": "2tp_i4Txjig",
+    "s": 8127
+   },
+   {
+    "t": "Alparslan – 32",
+    "yt": "42W6-C39Cs4",
+    "s": 8650
+   },
+   {
+    "t": "Uyanış – 32",
+    "yt": "_0ABiZzIXwk",
+    "s": 8409
+   },
+   {
+    "t": "Payitaht – 32",
+    "yt": "Lv7gs3kWKUg",
+    "s": 9870
+   },
+   {
+    "t": "Yunus Emre – 32",
+    "yt": "oeRTQH7io4c",
+    "s": 4726
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 34",
+    "yt": "Lt0HLrWDBBI",
+    "s": 4566
+   },
+   {
+    "t": "Diriliş Ertuğrul – 33",
+    "yt": "-RFYva6HJB8",
+    "s": 7181
+   },
+   {
+    "t": "Mehmed – 33",
+    "yt": "FXdbsjir0Ss",
+    "s": 9079
+   },
+   {
+    "t": "Alparslan – 33",
+    "yt": "0dFgQn3Vznc",
+    "s": 8873
+   },
+   {
+    "t": "Uyanış – 33",
+    "yt": "VG0f96IcBdk",
+    "s": 8491
+   },
+   {
+    "t": "Payitaht – 33",
+    "yt": "RntgaAn0LuM",
+    "s": 10189
+   },
+   {
+    "t": "Yunus Emre – 33",
+    "yt": "PMA9eCP-Zko",
+    "s": 4612
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 35",
+    "yt": "YJklkL4iKuA",
+    "s": 4640
+   },
+   {
+    "t": "Diriliş Ertuğrul – 34",
+    "yt": "WyUNYMzidHQ",
+    "s": 7406
+   },
+   {
+    "t": "Mehmed – 34",
+    "yt": "SReoszRXOto",
+    "s": 8823
+   },
+   {
+    "t": "Alparslan – 34",
+    "yt": "6U2m61vvZVI",
+    "s": 8868
+   },
+   {
+    "t": "Uyanış – 34",
+    "yt": "5RP-WTa3-x8",
+    "s": 9311
+   },
+   {
+    "t": "Payitaht – 34",
+    "yt": "54pf5PJ2lAs",
+    "s": 9340
+   },
+   {
+    "t": "Yunus Emre – 34",
+    "yt": "r-cdcRE2ICI",
+    "s": 4662
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 36",
+    "yt": "jtotWXJNzfY",
+    "s": 4959
+   },
+   {
+    "t": "Diriliş Ertuğrul – 35",
+    "yt": "IiDDPRqqzjc",
+    "s": 7084
+   },
+   {
+    "t": "Mehmed – 35",
+    "yt": "rmmBsdlCxek",
+    "s": 7969
+   },
+   {
+    "t": "Alparslan – 35",
+    "yt": "tl2tSzvuiEQ",
+    "s": 8775
+   },
+   {
+    "t": "Payitaht – 35",
+    "yt": "iueWgoexZsw",
+    "s": 9322
+   },
+   {
+    "t": "Yunus Emre – 35",
+    "yt": "awFO3H-A0JY",
+    "s": 4736
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 37",
+    "yt": "vY11tZS7NJw",
+    "s": 4452
+   },
+   {
+    "t": "Diriliş Ertuğrul – 36",
+    "yt": "s6tU2LMcLbs",
+    "s": 7366
+   },
+   {
+    "t": "Mehmed – 36",
+    "yt": "Z8DapjE_dYY",
+    "s": 8208
+   },
+   {
+    "t": "Alparslan – 36",
+    "yt": "XzASUBSB-Sc",
+    "s": 8839
+   },
+   {
+    "t": "Payitaht – 36",
+    "yt": "iMV-WaJr0YU",
+    "s": 10085
+   },
+   {
+    "t": "Yunus Emre – 36",
+    "yt": "PvsX7Jgp7So",
+    "s": 5055
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 38",
+    "yt": "hily3VXCArU",
+    "s": 4409
+   },
+   {
+    "t": "Diriliş Ertuğrul – 37",
+    "yt": "NiRm_IMI6oA",
+    "s": 7000
+   },
+   {
+    "t": "Mehmed – 37",
+    "yt": "-H-KxWsyneQ",
+    "s": 7891
+   },
+   {
+    "t": "Alparslan – 37",
+    "yt": "keeYzhWvDaY",
+    "s": 8452
+   },
+   {
+    "t": "Payitaht – 37",
+    "yt": "IdKWoFBr9zE",
+    "s": 9843
+   },
+   {
+    "t": "Yunus Emre – 37",
+    "yt": "FRgKMGTYkaw",
+    "s": 4548
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 39",
+    "yt": "03QdayFmnlo",
+    "s": 4532
+   },
+   {
+    "t": "Diriliş Ertuğrul – 38",
+    "yt": "KDYQwot98qU",
+    "s": 7071
+   },
+   {
+    "t": "Mehmed – 38",
+    "yt": "FgBHI8_oniM",
+    "s": 8075
+   },
+   {
+    "t": "Alparslan – 38",
+    "yt": "BKT3igPP1Wk",
+    "s": 8758
+   },
+   {
+    "t": "Payitaht – 38",
+    "yt": "5tE1ewUPcYE",
+    "s": 10049
+   },
+   {
+    "t": "Yunus Emre – 38",
+    "yt": "JuwA6XodNNE",
+    "s": 4504
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 40",
+    "yt": "o46c3pRY2B8",
+    "s": 5687
+   },
+   {
+    "t": "Diriliş Ertuğrul – 39",
+    "yt": "haVrED5gGD4",
+    "s": 7618
+   },
+   {
+    "t": "Mehmed – 39",
+    "yt": "RDUwVu31JIQ",
+    "s": 7968
+   },
+   {
+    "t": "Alparslan – 39",
+    "yt": "fnCB3JaRkek",
+    "s": 8527
+   },
+   {
+    "t": "Payitaht – 39",
+    "yt": "F_MboLh2EJg",
+    "s": 10171
+   },
+   {
+    "t": "Yunus Emre – 39",
+    "yt": "lubx6nh3x9g",
+    "s": 4629
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 41",
+    "yt": "7behNnTSiB4",
+    "s": 4932
+   },
+   {
+    "t": "Diriliş Ertuğrul – 40",
+    "yt": "NNpUKbsb7F8",
+    "s": 7168
+   },
+   {
+    "t": "Mehmed – 40",
+    "yt": "9QfETsBrtZU",
+    "s": 8895
+   },
+   {
+    "t": "Alparslan – 40",
+    "yt": "Y9Lk5i_DeIg",
+    "s": 8597
+   },
+   {
+    "t": "Payitaht – 40",
+    "yt": "fFr7tM5cPdI",
+    "s": 10169
+   },
+   {
+    "t": "Yunus Emre – 40",
+    "yt": "BOIy82Q69Lw",
+    "s": 5783
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 42",
+    "yt": "aTfGqyCljqA",
+    "s": 5170
+   },
+   {
+    "t": "Diriliş Ertuğrul – 41",
+    "yt": "YbEnOUMNEBw",
+    "s": 7021
+   },
+   {
+    "t": "Mehmed – 41",
+    "yt": "gRfvoHjYXo8",
+    "s": 8479
+   },
+   {
+    "t": "Alparslan – 41",
+    "yt": "xDf4lnEqza4",
+    "s": 8485
+   },
+   {
+    "t": "Payitaht – 41",
+    "yt": "g2Bno76UmkU",
+    "s": 9932
+   },
+   {
+    "t": "Yunus Emre – 41",
+    "yt": "qMUEG1FvRPo",
+    "s": 5029
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 43",
+    "yt": "b1MKA0wTbAU",
+    "s": 4767
+   },
+   {
+    "t": "Diriliş Ertuğrul – 42",
+    "yt": "MgY2maFMkY0",
+    "s": 6868
+   },
+   {
+    "t": "Mehmed – 42",
+    "yt": "GhR9IoKv9Vk",
+    "s": 9249
+   },
+   {
+    "t": "Alparslan – 42",
+    "yt": "jj4BJK87P-Q",
+    "s": 8437
+   },
+   {
+    "t": "Payitaht – 42",
+    "yt": "WLA-7NPyWxw",
+    "s": 10397
+   },
+   {
+    "t": "Yunus Emre – 42",
+    "yt": "HOWWylo9_Eo",
+    "s": 5266
+   },
+   {
+    "t": "Yunus Emre (kurdî) – 44",
+    "yt": "sBrlpfd5ISM",
+    "s": 6290
+   },
+   {
+    "t": "Diriliş Ertuğrul – 43",
+    "yt": "dAI5C8nmMKM",
+    "s": 6640
+   },
+   {
+    "t": "Mehmed – 43",
+    "yt": "AtN8lAKI_eI",
+    "s": 9175
+   },
+   {
+    "t": "Alparslan – 43",
+    "yt": "kg5UKLBiGgk",
+    "s": 8502
+   },
+   {
+    "t": "Payitaht – 43",
+    "yt": "JZzfeSftWho",
+    "s": 10525
+   },
+   {
+    "t": "Yunus Emre – 43",
+    "yt": "aG4iSuPYNqw",
+    "s": 4863
+   },
+   {
+    "t": "Diriliş Ertuğrul – 44",
+    "yt": "3n2pEQkNTZg",
+    "s": 6570
+   },
+   {
+    "t": "Mehmed – 44",
+    "yt": "ZQ0q0bH1W_o",
+    "s": 8172
+   },
+   {
+    "t": "Alparslan – 44",
+    "yt": "VE3SuxP-dBQ",
+    "s": 8586
+   },
+   {
+    "t": "Payitaht – 44",
+    "yt": "u2mD62OxKDQ",
+    "s": 10469
+   },
+   {
+    "t": "Yunus Emre – 44",
+    "yt": "Pe2s5Sr5BUk",
+    "s": 6385
+   },
+   {
+    "t": "Diriliş Ertuğrul – 45",
+    "yt": "zbdr6tdXVwM",
+    "s": 7067
+   },
+   {
+    "t": "Mehmed – 45",
+    "yt": "03WSwQfdU9I",
+    "s": 8505
+   },
+   {
+    "t": "Alparslan – 45",
+    "yt": "zrOSjSI3xJQ",
+    "s": 8271
+   },
+   {
+    "t": "Payitaht – 45",
+    "yt": "CJxqAWNCbTY",
+    "s": 10486
+   },
+   {
+    "t": "Diriliş Ertuğrul – 46",
+    "yt": "asemASngTAc",
+    "s": 8176
+   },
+   {
+    "t": "Mehmed – 46",
+    "yt": "NNhK5Wb1l0E",
+    "s": 8631
+   },
+   {
+    "t": "Alparslan – 46",
+    "yt": "7y9mqdT2Hec",
+    "s": 8577
+   },
+   {
+    "t": "Payitaht – 46",
+    "yt": "s59oh4ltBwg",
+    "s": 8750
+   },
+   {
+    "t": "Diriliş Ertuğrul – 47",
+    "yt": "9zsJX0f498Y",
+    "s": 6548
+   },
+   {
+    "t": "Mehmed – 47",
+    "yt": "2UGRYuSFvjc",
+    "s": 7309
+   },
+   {
+    "t": "Alparslan – 47",
+    "yt": "nGHwr1kFYFg",
+    "s": 8409
+   },
+   {
+    "t": "Payitaht – 47",
+    "yt": "P61j9hdefKU",
+    "s": 9600
+   },
+   {
+    "t": "Diriliş Ertuğrul – 48",
+    "yt": "iNp6PpHp1QQ",
+    "s": 7429
+   },
+   {
+    "t": "Mehmed – 48",
+    "yt": "GmygqjsfKys",
+    "s": 7774
+   },
+   {
+    "t": "Alparslan – 48",
+    "yt": "oBnUwC7Fs3w",
+    "s": 7994
+   },
+   {
+    "t": "Payitaht – 48",
+    "yt": "nsf2bDnTwcg",
+    "s": 9593
+   },
+   {
+    "t": "Diriliş Ertuğrul – 49",
+    "yt": "eWzsar3_qcM",
+    "s": 7639
+   },
+   {
+    "t": "Mehmed – 49",
+    "yt": "EJvk60DRVBw",
+    "s": 9264
+   },
+   {
+    "t": "Alparslan – 49",
+    "yt": "Q6oTXsxMvKY",
+    "s": 7987
+   },
+   {
+    "t": "Payitaht – 49",
+    "yt": "Blm3j806lkE",
+    "s": 9587
+   },
+   {
+    "t": "Diriliş Ertuğrul – 50",
+    "yt": "xh9A-MQoOjg",
+    "s": 6952
+   },
+   {
+    "t": "Mehmed – 50",
+    "yt": "-KFOEe2oVos",
+    "s": 7942
+   },
+   {
+    "t": "Alparslan – 50",
+    "yt": "6nZElpX5omA",
+    "s": 7939
+   },
+   {
+    "t": "Payitaht – 50",
+    "yt": "6yA13ZqfUQk",
+    "s": 9601
+   },
+   {
+    "t": "Diriliş Ertuğrul – 51",
+    "yt": "F2YB5dpcz1Y",
+    "s": 7257
+   },
+   {
+    "t": "Mehmed – 51",
+    "yt": "KJXZddfXcus",
+    "s": 8775
+   },
+   {
+    "t": "Alparslan – 51",
+    "yt": "jLcEZM3P7UE",
+    "s": 7934
+   },
+   {
+    "t": "Payitaht – 51",
+    "yt": "3iw1wotTwSk",
+    "s": 9062
+   },
+   {
+    "t": "Diriliş Ertuğrul – 52",
+    "yt": "_MCxZddg6cI",
+    "s": 7516
+   },
+   {
+    "t": "Mehmed – 52",
+    "yt": "YYgZSg1uLzE",
+    "s": 5996
+   },
+   {
+    "t": "Alparslan – 52",
+    "yt": "_HOVWSADsX0",
+    "s": 8287
+   },
+   {
+    "t": "Payitaht – 52",
+    "yt": "exKTeidJPvY",
+    "s": 8938
+   },
+   {
+    "t": "Diriliş Ertuğrul – 53",
+    "yt": "XONx-dn2qOY",
+    "s": 6776
+   },
+   {
+    "t": "Mehmed – 53",
+    "yt": "WWR1Hyfywzk",
+    "s": 8190
+   },
+   {
+    "t": "Alparslan – 53",
+    "yt": "6CwH5UPISXw",
+    "s": 8239
+   },
+   {
+    "t": "Payitaht – 53",
+    "yt": "SZfHO9PAZb0",
+    "s": 8742
+   },
+   {
+    "t": "Diriliş Ertuğrul – 54",
+    "yt": "Z7vI5bdf9GE",
+    "s": 7828
+   },
+   {
+    "t": "Mehmed – 54",
+    "yt": "kJX0LmSrwR4",
+    "s": 8021
+   },
+   {
+    "t": "Alparslan – 54",
+    "yt": "WCb0A3ZhePk",
+    "s": 8119
+   },
+   {
+    "t": "Payitaht – 54",
+    "yt": "pp5JVKDVprI",
+    "s": 8696
+   },
+   {
+    "t": "Diriliş Ertuğrul – 55",
+    "yt": "ieWQiNyhedY",
+    "s": 6891
+   },
+   {
+    "t": "Mehmed – 55",
+    "yt": "iXOV4_f_QS0",
+    "s": 9109
+   },
+   {
+    "t": "Alparslan – 55",
+    "yt": "GS6aI-NCwZs",
+    "s": 8704
+   },
+   {
+    "t": "Payitaht – 55",
+    "yt": "vKFqhTb7UIo",
+    "s": 11202
+   },
+   {
+    "t": "Diriliş Ertuğrul – 56",
+    "yt": "BPtFKE0LDRA",
+    "s": 6821
+   },
+   {
+    "t": "Mehmed – 56",
+    "yt": "Iw3e_mujbg0",
+    "s": 9120
+   },
+   {
+    "t": "Alparslan – 56",
+    "yt": "4lezZVg0gB8",
+    "s": 8885
+   },
+   {
+    "t": "Payitaht – 56",
+    "yt": "Pkgr3M47rTc",
+    "s": 9669
+   },
+   {
+    "t": "Diriliş Ertuğrul – 57",
+    "yt": "GAlQqy4UVK0",
+    "s": 6872
+   },
+   {
+    "t": "Mehmed – 57",
+    "yt": "4EMAaniwPr4",
+    "s": 8626
+   },
+   {
+    "t": "Alparslan – 57",
+    "yt": "qbUOCZTz6tg",
+    "s": 8877
+   },
+   {
+    "t": "Payitaht – 57",
+    "yt": "0-z7IWcOHzM",
+    "s": 10103
+   },
+   {
+    "t": "Diriliş Ertuğrul – 58",
+    "yt": "74HXJRqMiqo",
+    "s": 7618
+   },
+   {
+    "t": "Mehmed – 58",
+    "yt": "Ptpx3uX2GyM",
+    "s": 8263
+   },
+   {
+    "t": "Alparslan – 58",
+    "yt": "rMFWL32fb8A",
+    "s": 9445
+   },
+   {
+    "t": "Payitaht – 58",
+    "yt": "u9MWAZTo-s0",
+    "s": 10272
+   },
+   {
+    "t": "Diriliş Ertuğrul – 59",
+    "yt": "_tD6XfDxKpE",
+    "s": 7130
+   },
+   {
+    "t": "Mehmed – 59",
+    "yt": "5X2yp2Wm16I",
+    "s": 6898
+   },
+   {
+    "t": "Alparslan – 59",
+    "yt": "wkQbv9B9hFc",
+    "s": 8850
+   },
+   {
+    "t": "Payitaht – 59",
+    "yt": "pY7Ot5WWOG8",
+    "s": 10272
+   },
+   {
+    "t": "Diriliş Ertuğrul – 60",
+    "yt": "Z_W0SJpvWdo",
+    "s": 7172
+   },
+   {
+    "t": "Mehmed – 60",
+    "yt": "ylkPm92nFgE",
+    "s": 8315
+   },
+   {
+    "t": "Alparslan – 60",
+    "yt": "36TG4h3neoU",
+    "s": 8371
+   },
+   {
+    "t": "Payitaht – 60",
+    "yt": "1nMKaPWuFv4",
+    "s": 9931
+   },
+   {
+    "t": "Diriliş Ertuğrul – 61",
+    "yt": "9TriWHpdjsE",
+    "s": 8139
+   },
+   {
+    "t": "Mehmed – 61",
+    "yt": "STMYbRuylUM",
+    "s": 8905
+   },
+   {
+    "t": "Payitaht – 61",
+    "yt": "VoPjFaa93_g",
+    "s": 10692
+   },
+   {
+    "t": "Diriliş Ertuğrul – 62",
+    "yt": "FEJzKMThDzo",
+    "s": 7740
+   },
+   {
+    "t": "Mehmed – 62",
+    "yt": "kiIwMpe6R9I",
+    "s": 9143
+   },
+   {
+    "t": "Payitaht – 62",
+    "yt": "afgGWdg1M_c",
+    "s": 10032
+   },
+   {
+    "t": "Diriliş Ertuğrul – 63",
+    "yt": "DYxhH9ZTuZE",
+    "s": 7179
+   },
+   {
+    "t": "Mehmed – 63",
+    "yt": "19_yXJhPl94",
+    "s": 8692
+   },
+   {
+    "t": "Payitaht – 63",
+    "yt": "uTv3GKYu0XM",
+    "s": 9109
+   },
+   {
+    "t": "Diriliş Ertuğrul – 64",
+    "yt": "XO0Kabygai8",
+    "s": 6872
+   },
+   {
+    "t": "Mehmed – 64",
+    "yt": "p8_Whe6gczo",
+    "s": 9300
+   },
+   {
+    "t": "Payitaht – 64",
+    "yt": "qRAMETB-4sI",
+    "s": 9376
+   },
+   {
+    "t": "Diriliş Ertuğrul – 65",
+    "yt": "9ybdKFBOhuE",
+    "s": 7046
+   },
+   {
+    "t": "Mehmed – 65",
+    "yt": "xSapTNtf3JI",
+    "s": 8671
+   },
+   {
+    "t": "Payitaht – 65",
+    "yt": "uHgmm-z6HIM",
+    "s": 9255
+   },
+   {
+    "t": "Diriliş Ertuğrul – 66",
+    "yt": "Rc-L2Uutkh8",
+    "s": 7388
+   },
+   {
+    "t": "Mehmed – 66",
+    "yt": "d6N-u4AHoOY",
+    "s": 8595
+   },
+   {
+    "t": "Payitaht – 66",
+    "yt": "6SKrHY7nAGg",
+    "s": 9491
+   },
+   {
+    "t": "Diriliş Ertuğrul – 67",
+    "yt": "DRgb8h3tHBw",
+    "s": 7067
+   },
+   {
+    "t": "Mehmed – 67",
+    "yt": "ZOo94FJT8lM",
+    "s": 9273
+   },
+   {
+    "t": "Payitaht – 67",
+    "yt": "iuhVgAbafY8",
+    "s": 9024
+   },
+   {
+    "t": "Diriliş Ertuğrul – 68",
+    "yt": "LaILK_XXEHQ",
+    "s": 7204
+   },
+   {
+    "t": "Mehmed – 68",
+    "yt": "mG2VlKVl9pw",
+    "s": 8984
+   },
+   {
+    "t": "Payitaht – 68",
+    "yt": "p-omv7hBtVU",
+    "s": 9816
+   },
+   {
+    "t": "Diriliş Ertuğrul – 69",
+    "yt": "45OwMfDnpRc",
+    "s": 8120
+   },
+   {
+    "t": "Mehmed – 69",
+    "yt": "0bTo3XHowDc",
+    "s": 8629
+   },
+   {
+    "t": "Payitaht – 69",
+    "yt": "E7T4VJv7L7k",
+    "s": 9812
+   },
+   {
+    "t": "Diriliş Ertuğrul – 70",
+    "yt": "sSTlW5DHAGY",
+    "s": 7216
+   },
+   {
+    "t": "Mehmed – 70",
+    "yt": "03rYNbSJ9qU",
+    "s": 8743
+   },
+   {
+    "t": "Payitaht – 70",
+    "yt": "qNnKvbSpn8g",
+    "s": 8813
+   },
+   {
+    "t": "Diriliş Ertuğrul – 71",
+    "yt": "a9Odj7OqBDA",
+    "s": 8403
+   },
+   {
+    "t": "Mehmed – 71",
+    "yt": "DtZMaFnr8n8",
+    "s": 8740
+   },
+   {
+    "t": "Payitaht – 71",
+    "yt": "CGuVT4wykKE",
+    "s": 8935
+   },
+   {
+    "t": "Diriliş Ertuğrul – 72",
+    "yt": "cluYdaEl_tA",
+    "s": 6426
+   },
+   {
+    "t": "Mehmed – 72",
+    "yt": "ICeHq4af4zk",
+    "s": 8428
+   },
+   {
+    "t": "Payitaht – 72",
+    "yt": "39pXTWruI1A",
+    "s": 9389
+   },
+   {
+    "t": "Diriliş Ertuğrul – 73",
+    "yt": "VlDvysPLK4k",
+    "s": 7767
+   },
+   {
+    "t": "Mehmed – 73",
+    "yt": "9zMYbUyzKCE",
+    "s": 8685
+   },
+   {
+    "t": "Payitaht – 73",
+    "yt": "nT-VXHKU71U",
+    "s": 9680
+   },
+   {
+    "t": "Diriliş Ertuğrul – 74",
+    "yt": "r4rk2IhLrMo",
+    "s": 7835
+   },
+   {
+    "t": "Mehmed – 74",
+    "yt": "nVYIRc4hVlg",
+    "s": 7789
+   },
+   {
+    "t": "Payitaht – 74",
+    "yt": "7qvLaXWu-iU",
+    "s": 8572
+   },
+   {
+    "t": "Diriliş Ertuğrul – 75",
+    "yt": "1uxJSADPIK8",
+    "s": 8071
+   },
+   {
+    "t": "Mehmed – 75",
+    "yt": "7_1BlaNZr24",
+    "s": 8346
+   },
+   {
+    "t": "Payitaht – 75",
+    "yt": "NVl9-KdnNsI",
+    "s": 8910
+   },
+   {
+    "t": "Diriliş Ertuğrul – 76",
+    "yt": "vlw0O45NZUQ",
+    "s": 7915
+   },
+   {
+    "t": "Mehmed – 76",
+    "yt": "TfmaMV2fbaU",
+    "s": 9138
+   },
+   {
+    "t": "Payitaht – 76",
+    "yt": "hv1CuOvOpdk",
+    "s": 8824
+   },
+   {
+    "t": "Diriliş Ertuğrul – 77",
+    "yt": "SKU86ihb-k8",
+    "s": 7742
+   },
+   {
+    "t": "Mehmed – 77",
+    "yt": "GJ-JinEUoSk",
+    "s": 7698
+   },
+   {
+    "t": "Payitaht – 77",
+    "yt": "HcafLfjFaIc",
+    "s": 8859
+   },
+   {
+    "t": "Diriliş Ertuğrul – 78",
+    "yt": "J2f3m0I9Tac",
+    "s": 7751
+   },
+   {
+    "t": "Mehmed – 78",
+    "yt": "vzPvVNqu7mI",
+    "s": 6305
+   },
+   {
+    "t": "Payitaht – 78",
+    "yt": "wLJ7WWPp3-Y",
+    "s": 7795
+   },
+   {
+    "t": "Diriliş Ertuğrul – 79",
+    "yt": "5r0kQhSh80U",
+    "s": 7801
+   },
+   {
+    "t": "Mehmed – 79",
+    "yt": "yfk4_NApJ74",
+    "s": 6300
+   },
+   {
+    "t": "Payitaht – 79",
+    "yt": "QJo_atu-wlk",
+    "s": 7202
+   },
+   {
+    "t": "Diriliş Ertuğrul – 80",
+    "yt": "9NI4vZGqXWQ",
+    "s": 7493
+   },
+   {
+    "t": "Mehmed – 80",
+    "yt": "N71Im04BDSM",
+    "s": 8837
+   },
+   {
+    "t": "Payitaht – 80",
+    "yt": "j8nErtuPJR0",
+    "s": 8878
+   },
+   {
+    "t": "Diriliş Ertuğrul – 81",
+    "yt": "FU3xEmOyq1A",
+    "s": 6863
+   },
+   {
+    "t": "Mehmed – 81",
+    "yt": "KIot5Q9U3KA",
+    "s": 8258
+   },
+   {
+    "t": "Payitaht – 81",
+    "yt": "2OkehwhP3oc",
+    "s": 8635
+   },
+   {
+    "t": "Diriliş Ertuğrul – 82",
+    "yt": "SAk1HwV-tTo",
+    "s": 7400
+   },
+   {
+    "t": "Mehmed – 82",
+    "yt": "IrHV3XcH58Y",
+    "s": 8156
+   },
+   {
+    "t": "Payitaht – 82",
+    "yt": "8Ob1A3m8rfY",
+    "s": 8691
+   },
+   {
+    "t": "Diriliş Ertuğrul – 83",
+    "yt": "Ic-FLdpj3nQ",
+    "s": 7835
+   },
+   {
+    "t": "Mehmed – 83",
+    "yt": "eJR3uDUIAMc",
+    "s": 8991
+   },
+   {
+    "t": "Payitaht – 83",
+    "yt": "buFb_0V6_-s",
+    "s": 8960
+   },
+   {
+    "t": "Diriliş Ertuğrul – 84",
+    "yt": "Qo-i5LM35Kk",
+    "s": 6690
+   },
+   {
+    "t": "Mehmed – 84",
+    "yt": "Mukn1LtO2mA",
+    "s": 9604
+   },
+   {
+    "t": "Payitaht – 84",
+    "yt": "v0r4xuLMmjU",
+    "s": 7947
+   },
+   {
+    "t": "Diriliş Ertuğrul – 85",
+    "yt": "xtT0syP2TAI",
+    "s": 8401
+   },
+   {
+    "t": "Mehmed – 85",
+    "yt": "sG_iVi410qs",
+    "s": 6697
+   },
+   {
+    "t": "Payitaht – 85",
+    "yt": "b-7JQ70TQeY",
+    "s": 7954
+   },
+   {
+    "t": "Diriliş Ertuğrul – 86",
+    "yt": "_lZz0GGpYLQ",
+    "s": 6775
+   },
+   {
+    "t": "Mehmed – 86",
+    "yt": "Tr_6AY4-da4",
+    "s": 8021
+   },
+   {
+    "t": "Payitaht – 86",
+    "yt": "rShTaXOFb_U",
+    "s": 8100
+   },
+   {
+    "t": "Diriliş Ertuğrul – 87",
+    "yt": "e1O6-w7VOdA",
+    "s": 6658
+   },
+   {
+    "t": "Mehmed – 87",
+    "yt": "1DieW15G5tY",
+    "s": 7992
+   },
+   {
+    "t": "Diriliş Ertuğrul – 88",
+    "yt": "P-I7GSLbvUA",
+    "s": 7713
+   },
+   {
+    "t": "Mehmed – 88",
+    "yt": "v-72BI0GTj0",
+    "s": 6204
+   },
+   {
+    "t": "Diriliş Ertuğrul – 89",
+    "yt": "WuO42vQ0arI",
+    "s": 7507
+   },
+   {
+    "t": "Mehmed – 89",
+    "yt": "WJu3N31WVIE",
+    "s": 6466
+   },
+   {
+    "t": "Diriliş Ertuğrul – 90",
+    "yt": "Ou7ob5ffgts",
+    "s": 6978
+   },
+   {
+    "t": "Mehmed – 90",
+    "yt": "G3pXjEPt0xE",
+    "s": 8265
+   },
+   {
+    "t": "Diriliş Ertuğrul – 91",
+    "yt": "pNqWAa2f_3g",
+    "s": 9058
+   },
+   {
+    "t": "Mehmed – 91",
+    "yt": "pmR5be7tIR4",
+    "s": 8720
+   },
+   {
+    "t": "Diriliş Ertuğrul – 92",
+    "yt": "v2OEm77Mvvo",
+    "s": 7319
+   },
+   {
+    "t": "Mehmed – 92",
+    "yt": "htIGhEPUVsA",
+    "s": 7765
+   },
+   {
+    "t": "Diriliş Ertuğrul – 93",
+    "yt": "3XmHBRTOe10",
+    "s": 6702
+   },
+   {
+    "t": "Mehmed – 93",
+    "yt": "Mj7iKnHjadk",
+    "s": 8457
+   },
+   {
+    "t": "Diriliş Ertuğrul – 94",
+    "yt": "jK8NlUz-30w",
+    "s": 6224
+   },
+   {
+    "t": "Mehmed – 94",
+    "yt": "HG3VxPX5F1k",
+    "s": 9021
+   },
+   {
+    "t": "Diriliş Ertuğrul – 95",
+    "yt": "Q5G9zEbI_Wg",
+    "s": 6334
+   },
+   {
+    "t": "Diriliş Ertuğrul – 96",
+    "yt": "fDha37Ui5AQ",
+    "s": 7045
+   },
+   {
+    "t": "Diriliş Ertuğrul – 97",
+    "yt": "Ii2OshhW6-I",
+    "s": 6829
+   },
+   {
+    "t": "Diriliş Ertuğrul – 98",
+    "yt": "HvzdcDd4sMc",
+    "s": 6651
+   },
+   {
+    "t": "Diriliş Ertuğrul – 99",
+    "yt": "FFpNg2yfbmM",
+    "s": 6628
+   },
+   {
+    "t": "Diriliş Ertuğrul – 100",
+    "yt": "o3DxPdN999A",
+    "s": 7062
+   },
+   {
+    "t": "Diriliş Ertuğrul – 101",
+    "yt": "wknQktsrZcY",
+    "s": 7981
+   },
+   {
+    "t": "Diriliş Ertuğrul – 102",
+    "yt": "SOZqYgn0ZBM",
+    "s": 6611
+   },
+   {
+    "t": "Diriliş Ertuğrul – 103",
+    "yt": "eWguu7Vq35I",
+    "s": 7108
+   },
+   {
+    "t": "Diriliş Ertuğrul – 104",
+    "yt": "3-EkrLH7ALc",
+    "s": 7161
+   },
+   {
+    "t": "Diriliş Ertuğrul – 105",
+    "yt": "aAJQXBMp_gs",
+    "s": 6710
+   },
+   {
+    "t": "Diriliş Ertuğrul – 106",
+    "yt": "JHvpyVG7aoE",
+    "s": 5427
+   },
+   {
+    "t": "Diriliş Ertuğrul – 107",
+    "yt": "Cx5y1jdqUgM",
+    "s": 8124
+   },
+   {
+    "t": "Diriliş Ertuğrul – 108",
+    "yt": "ZYHVJ93usrM",
+    "s": 8896
+   },
+   {
+    "t": "Diriliş Ertuğrul – 109",
+    "yt": "-hYVFxETccY",
+    "s": 8752
+   },
+   {
+    "t": "Diriliş Ertuğrul – 110",
+    "yt": "bLAP5qOgnIA",
+    "s": 8923
+   },
+   {
+    "t": "Diriliş Ertuğrul – 111",
+    "yt": "4NSB5RAuOSw",
+    "s": 6658
+   },
+   {
+    "t": "Diriliş Ertuğrul – 112",
+    "yt": "kFfLdXCJc2w",
+    "s": 8251
+   },
+   {
+    "t": "Diriliş Ertuğrul – 113",
+    "yt": "rUk3crDwzH0",
+    "s": 7707
+   },
+   {
+    "t": "Diriliş Ertuğrul – 114",
+    "yt": "DJGoNZY3Rlo",
+    "s": 7006
+   },
+   {
+    "t": "Diriliş Ertuğrul – 115",
+    "yt": "EbKkx5HrTxs",
+    "s": 6976
+   },
+   {
+    "t": "Diriliş Ertuğrul – 116",
+    "yt": "OG1E-5vlrm8",
+    "s": 7502
+   },
+   {
+    "t": "Diriliş Ertuğrul – 117",
+    "yt": "yMNeUlKsnoA",
+    "s": 7893
+   },
+   {
+    "t": "Diriliş Ertuğrul – 118",
+    "yt": "AdQPbg76DqQ",
+    "s": 7805
+   },
+   {
+    "t": "Diriliş Ertuğrul – 119",
+    "yt": "8U5xznxREHw",
+    "s": 7285
+   },
+   {
+    "t": "Diriliş Ertuğrul – 120",
+    "yt": "hi_-x7oN1FI",
+    "s": 6584
+   },
+   {
+    "t": "Diriliş Ertuğrul – 121",
+    "yt": "6dijff3frAg",
+    "s": 6435
+   },
+   {
+    "t": "Diriliş Ertuğrul – 122",
+    "yt": "jHTmsiYHTPk",
+    "s": 8329
+   },
+   {
+    "t": "Diriliş Ertuğrul – 123",
+    "yt": "MqgBHjFKlNY",
+    "s": 8310
+   },
+   {
+    "t": "Diriliş Ertuğrul – 124",
+    "yt": "oFSlqS-jiw8",
+    "s": 7389
+   },
+   {
+    "t": "Diriliş Ertuğrul – 125",
+    "yt": "HZ3rfF4_bUg",
+    "s": 6939
+   },
+   {
+    "t": "Diriliş Ertuğrul – 126",
+    "yt": "qt_LZNK6vHI",
+    "s": 6923
+   },
+   {
+    "t": "Diriliş Ertuğrul – 127",
+    "yt": "XmSUuAJWvFc",
+    "s": 8348
+   },
+   {
+    "t": "Diriliş Ertuğrul – 128",
+    "yt": "1N1i3_KD5ag",
+    "s": 8175
+   },
+   {
+    "t": "Diriliş Ertuğrul – 129",
+    "yt": "5nRHDKMgYJc",
+    "s": 6115
+   },
+   {
+    "t": "Diriliş Ertuğrul – 130",
+    "yt": "Zy9nj3jURYc",
+    "s": 6567
+   },
+   {
+    "t": "Diriliş Ertuğrul – 131",
+    "yt": "CFBDoezxUSA",
+    "s": 6531
+   },
+   {
+    "t": "Diriliş Ertuğrul – 132",
+    "yt": "50lF-ppoyNo",
+    "s": 7457
+   },
+   {
+    "t": "Diriliş Ertuğrul – 133",
+    "yt": "_dt--eCJKZM",
+    "s": 6874
+   },
+   {
+    "t": "Diriliş Ertuğrul – 134",
+    "yt": "BlK9top9d1E",
+    "s": 7061
+   },
+   {
+    "t": "Diriliş Ertuğrul – 135",
+    "yt": "FLNIak-i85E",
+    "s": 7547
+   },
+   {
+    "t": "Diriliş Ertuğrul – 136",
+    "yt": "HL6KzJBe2P0",
+    "s": 6514
+   },
+   {
+    "t": "Diriliş Ertuğrul – 137",
+    "yt": "hx9Ki380rsw",
+    "s": 7108
+   },
+   {
+    "t": "Diriliş Ertuğrul – 138",
+    "yt": "173qN0_-i0Y",
+    "s": 7320
+   },
+   {
+    "t": "Diriliş Ertuğrul – 139",
+    "yt": "5G4f776onkQ",
+    "s": 7844
+   },
+   {
+    "t": "Diriliş Ertuğrul – 140",
+    "yt": "nXsICZ58EAU",
+    "s": 7094
+   },
+   {
+    "t": "Diriliş Ertuğrul – 141",
+    "yt": "56q-rrWehg8",
+    "s": 7814
+   },
+   {
+    "t": "Diriliş Ertuğrul – 142",
+    "yt": "T2Bbfn0ahnQ",
+    "s": 7907
+   },
+   {
+    "t": "Diriliş Ertuğrul – 143",
+    "yt": "UHY8gePg2Ls",
+    "s": 6571
+   },
+   {
+    "t": "Diriliş Ertuğrul – 144",
+    "yt": "1P3fxlztM6U",
+    "s": 7767
+   },
+   {
+    "t": "Diriliş Ertuğrul – 145",
+    "yt": "5rI4hZSLCxQ",
+    "s": 6683
+   },
+   {
+    "t": "Diriliş Ertuğrul – 146",
+    "yt": "EVYcZlV95AY",
+    "s": 7724
+   },
+   {
+    "t": "Diriliş Ertuğrul – 147",
+    "yt": "HcPr3enAknM",
+    "s": 8121
+   },
+   {
+    "t": "Diriliş Ertuğrul – 148",
+    "yt": "7ZNh16IAjdc",
+    "s": 6685
+   },
+   {
+    "t": "Diriliş Ertuğrul – 149",
+    "yt": "KwO35uzitKE",
+    "s": 6621
+   },
+   {
+    "t": "Diriliş Ertuğrul – 150",
+    "yt": "lg1XsZk5dvQ",
+    "s": 6950
+   }
+  ],
+  "din": [
+   {
+    "t": "Heyata Pêxember – 1",
+    "yt": "Vlbi1RGyWyM",
+    "s": 1805
+   },
+   {
+    "t": "Vahyin İzinde – 1",
+    "yt": "XYxO2UYEqD0",
+    "s": 1693
+   },
+   {
+    "t": "Rahmet Elçileri – 1",
+    "yt": "a7lkr-fkz9w",
+    "s": 1713
+   },
+   {
+    "t": "Dostên Xwedê – 1",
+    "yt": "V0ObbbNn7nw",
+    "s": 1005
+   },
+   {
+    "t": "Kur'an Dersleri – 1",
+    "yt": "qxXCZdB25E8",
+    "s": 268
+   },
+   {
+    "t": "Heyata Pêxember – 2",
+    "yt": "11CaXNENCdQ",
+    "s": 1734
+   },
+   {
+    "t": "Vahyin İzinde – 2",
+    "yt": "3DkQ103aENo",
+    "s": 2111
+   },
+   {
+    "t": "Rahmet Elçileri – 2",
+    "yt": "37ihdD-vxcM",
+    "s": 1450
+   },
+   {
+    "t": "Dostên Xwedê – 2",
+    "yt": "Oc8SoF7qZZ0",
+    "s": 946
+   },
+   {
+    "t": "Kur'an Dersleri – 2",
+    "yt": "bCBHtohhCsI",
+    "s": 180
+   },
+   {
+    "t": "Heyata Pêxember – 3",
+    "yt": "ew3Kgl3YqIY",
+    "s": 1809
+   },
+   {
+    "t": "Vahyin İzinde – 3",
+    "yt": "k-24kCfT6ok",
+    "s": 1947
+   },
+   {
+    "t": "Rahmet Elçileri – 3",
+    "yt": "fSTvJ_OExqU",
+    "s": 1536
+   },
+   {
+    "t": "Dostên Xwedê – 3",
+    "yt": "xe-iGJQRh_U",
+    "s": 937
+   },
+   {
+    "t": "Kur'an Dersleri – 3",
+    "yt": "dGiqhF5XziY",
+    "s": 256
+   },
+   {
+    "t": "Heyata Pêxember – 4",
+    "yt": "p6gYdK-9wmM",
+    "s": 1874
+   },
+   {
+    "t": "Vahyin İzinde – 4",
+    "yt": "Be2HpHM37mI",
+    "s": 1659
+   },
+   {
+    "t": "Rahmet Elçileri – 4",
+    "yt": "uYw_iNff-Q4",
+    "s": 1527
+   },
+   {
+    "t": "Dostên Xwedê – 4",
+    "yt": "EItT1JVAI5g",
+    "s": 1027
+   },
+   {
+    "t": "Kur'an Dersleri – 4",
+    "yt": "JoSehOoZQ3o",
+    "s": 162
+   },
+   {
+    "t": "Heyata Pêxember – 5",
+    "yt": "45NbH0-Iwcs",
+    "s": 1821
+   },
+   {
+    "t": "Vahyin İzinde – 5",
+    "yt": "C5wQbILxySE",
+    "s": 1685
+   },
+   {
+    "t": "Rahmet Elçileri – 5",
+    "yt": "z2wRwqxfcsI",
+    "s": 1689
+   },
+   {
+    "t": "Dostên Xwedê – 5",
+    "yt": "nLwGlenOr4Q",
+    "s": 959
+   },
+   {
+    "t": "Kur'an Dersleri – 5",
+    "yt": "fo61Tg9MJOw",
+    "s": 210
+   },
+   {
+    "t": "Heyata Pêxember – 6",
+    "yt": "rNfh0SLzGqs",
+    "s": 1803
+   },
+   {
+    "t": "Vahyin İzinde – 6",
+    "yt": "KtqffJFX7dw",
+    "s": 1684
+   },
+   {
+    "t": "Rahmet Elçileri – 6",
+    "yt": "6chvlPCXIcc",
+    "s": 2189
+   },
+   {
+    "t": "Dostên Xwedê – 6",
+    "yt": "H7_OVECueqU",
+    "s": 941
+   },
+   {
+    "t": "Kur'an Dersleri – 6",
+    "yt": "XIiOvXo_4zg",
+    "s": 207
+   },
+   {
+    "t": "Heyata Pêxember – 7",
+    "yt": "-_xkIpru_ao",
+    "s": 1804
+   },
+   {
+    "t": "Vahyin İzinde – 7",
+    "yt": "uQheIXcd0FI",
+    "s": 1721
+   },
+   {
+    "t": "Rahmet Elçileri – 7",
+    "yt": "PTPWfAxr6mc",
+    "s": 1784
+   },
+   {
+    "t": "Dostên Xwedê – 7",
+    "yt": "2uZl87ELKWQ",
+    "s": 924
+   },
+   {
+    "t": "Kur'an Dersleri – 7",
+    "yt": "Kw4nPEMYQyk",
+    "s": 202
+   },
+   {
+    "t": "Heyata Pêxember – 8",
+    "yt": "GBuy8ZyIVms",
+    "s": 1833
+   },
+   {
+    "t": "Vahyin İzinde – 8",
+    "yt": "J1fIfo2M_jY",
+    "s": 1846
+   },
+   {
+    "t": "Rahmet Elçileri – 8",
+    "yt": "FFT8otFMZQ0",
+    "s": 1878
+   },
+   {
+    "t": "Dostên Xwedê – 8",
+    "yt": "Tkx-J4QcNYw",
+    "s": 935
+   },
+   {
+    "t": "Kur'an Dersleri – 8",
+    "yt": "kxNCMdeEjLY",
+    "s": 196
+   },
+   {
+    "t": "Heyata Pêxember – 9",
+    "yt": "LHbNHEoH0GM",
+    "s": 1808
+   },
+   {
+    "t": "Vahyin İzinde – 9",
+    "yt": "sJSR50mb2Tc",
+    "s": 810
+   },
+   {
+    "t": "Rahmet Elçileri – 9",
+    "yt": "XB0WNHJ_WWs",
+    "s": 1906
+   },
+   {
+    "t": "Dostên Xwedê – 9",
+    "yt": "twXNQ4zsM3U",
+    "s": 910
+   },
+   {
+    "t": "Kur'an Dersleri – 9",
+    "yt": "Byk2xrz_7ps",
+    "s": 231
+   },
+   {
+    "t": "Heyata Pêxember – 10",
+    "yt": "KzHRes0_H7M",
+    "s": 1758
+   },
+   {
+    "t": "Vahyin İzinde – 11",
+    "yt": "WjgcBXqjqj0",
+    "s": 127
+   },
+   {
+    "t": "Rahmet Elçileri – 10",
+    "yt": "RU9pWzpFaTU",
+    "s": 1928
+   },
+   {
+    "t": "Dostên Xwedê – 10",
+    "yt": "iU3XJ35PMkY",
+    "s": 937
+   },
+   {
+    "t": "Kur'an Dersleri – 12",
+    "yt": "fhMIf5J5H1k",
+    "s": 134
+   },
+   {
+    "t": "Heyata Pêxember – 11",
+    "yt": "uILFOUVCk6Q",
+    "s": 1792
+   },
+   {
+    "t": "Vahyin İzinde – 13",
+    "yt": "Yw5qSGa4yZc",
+    "s": 129
+   },
+   {
+    "t": "Rahmet Elçileri – 11",
+    "yt": "lJh-hYHfZLk",
+    "s": 2062
+   },
+   {
+    "t": "Dostên Xwedê – 11",
+    "yt": "1kVMwMd9QJo",
+    "s": 929
+   },
+   {
+    "t": "Kur'an Dersleri – 13",
+    "yt": "OSsebm45yvs",
+    "s": 468
+   },
+   {
+    "t": "Heyata Pêxember – 12",
+    "yt": "9iBYJVxh-_Q",
+    "s": 1821
+   },
+   {
+    "t": "Vahyin İzinde – 14",
+    "yt": "2GCmcKEbTek",
+    "s": 348
+   },
+   {
+    "t": "Rahmet Elçileri – 12",
+    "yt": "sfnj8aITzKA",
+    "s": 1767
+   },
+   {
+    "t": "Dostên Xwedê – 12",
+    "yt": "_z8YjjlX9EA",
+    "s": 967
+   },
+   {
+    "t": "Kur'an Dersleri – 22",
+    "yt": "ryslOvnOHq4",
+    "s": 150
+   },
+   {
+    "t": "Heyata Pêxember – 13",
+    "yt": "NdlhGKgXniE",
+    "s": 1794
+   },
+   {
+    "t": "Vahyin İzinde – 15",
+    "yt": "rVydDDK8BLE",
+    "s": 395
+   },
+   {
+    "t": "Rahmet Elçileri – 13",
+    "yt": "FrE2SQWNnec",
+    "s": 1738
+   },
+   {
+    "t": "Dostên Xwedê – 13",
+    "yt": "SLXXmQ4i3Bk",
+    "s": 922
+   },
+   {
+    "t": "Kur'an Dersleri – 25",
+    "yt": "JLglwmzGrLQ",
+    "s": 194
+   },
+   {
+    "t": "Heyata Pêxember – 14",
+    "yt": "7N-iVhuF7OE",
+    "s": 1794
+   },
+   {
+    "t": "Vahyin İzinde – 16",
+    "yt": "Z1gnf2GQBJk",
+    "s": 294
+   },
+   {
+    "t": "Rahmet Elçileri – 14",
+    "yt": "L_27lSEFkNI",
+    "s": 1802
+   },
+   {
+    "t": "Dostên Xwedê – 14",
+    "yt": "zYSH7_XlXCo",
+    "s": 950
+   },
+   {
+    "t": "Kur'an Dersleri – 26",
+    "yt": "jc5owxu4sM4",
+    "s": 141
+   },
+   {
+    "t": "Heyata Pêxember – 15",
+    "yt": "Q6mZtXgY56c",
+    "s": 1741
+   },
+   {
+    "t": "Vahyin İzinde – 17",
+    "yt": "_t664BT-jdA",
+    "s": 829
+   },
+   {
+    "t": "Rahmet Elçileri – 15",
+    "yt": "WbYb-D8o2dM",
+    "s": 1810
+   },
+   {
+    "t": "Dostên Xwedê – 15",
+    "yt": "VOveQnl7U3M",
+    "s": 917
+   },
+   {
+    "t": "Kur'an Dersleri – 27",
+    "yt": "RkUAzeTt7Qc",
+    "s": 160
+   },
+   {
+    "t": "Heyata Pêxember – 16",
+    "yt": "fjJBjaGTA_s",
+    "s": 1745
+   },
+   {
+    "t": "Vahyin İzinde – 18",
+    "yt": "_21Xemb00T0",
+    "s": 560
+   },
+   {
+    "t": "Rahmet Elçileri – 16",
+    "yt": "_vQh2qvDeYo",
+    "s": 1751
+   },
+   {
+    "t": "Kur'an Dersleri – 34",
+    "yt": "CCKZhebgosk",
+    "s": 155
+   },
+   {
+    "t": "Heyata Pêxember – 17",
+    "yt": "2nRhwrG1w7Y",
+    "s": 1839
+   },
+   {
+    "t": "Vahyin İzinde – 19",
+    "yt": "AGYa4jaAMs4",
+    "s": 662
+   },
+   {
+    "t": "Rahmet Elçileri – 17",
+    "yt": "WjNhrCtCqh8",
+    "s": 1706
+   },
+   {
+    "t": "Kur'an Dersleri – 38",
+    "yt": "_7tlfMfylMc",
+    "s": 155
+   },
+   {
+    "t": "Heyata Pêxember – 18",
+    "yt": "vv_rRoMk17g",
+    "s": 1814
+   },
+   {
+    "t": "Vahyin İzinde – 20",
+    "yt": "iK30PG173SU",
+    "s": 397
+   },
+   {
+    "t": "Rahmet Elçileri – 18",
+    "yt": "AW5D1YUISJ0",
+    "s": 1858
+   },
+   {
+    "t": "Kur'an Dersleri – 41",
+    "yt": "13QwYrLzOsw",
+    "s": 152
+   },
+   {
+    "t": "Heyata Pêxember – 19",
+    "yt": "Xsx1mPsc7ZA",
+    "s": 1775
+   },
+   {
+    "t": "Vahyin İzinde – 21",
+    "yt": "4aG5isornyI",
+    "s": 151
+   },
+   {
+    "t": "Rahmet Elçileri – 19",
+    "yt": "-l1Lfsa-IpY",
+    "s": 1696
+   },
+   {
+    "t": "Kur'an Dersleri – 43",
+    "yt": "pR6MewRIv1g",
+    "s": 283
+   },
+   {
+    "t": "Heyata Pêxember – 20",
+    "yt": "8K_B9y3xpdI",
+    "s": 1771
+   },
+   {
+    "t": "Vahyin İzinde – 22",
+    "yt": "8GxIQERYXKw",
+    "s": 347
+   },
+   {
+    "t": "Rahmet Elçileri – 20",
+    "yt": "BtdLaS4pqK0",
+    "s": 1793
+   },
+   {
+    "t": "Kur'an Dersleri – 44",
+    "yt": "6tRr3Dnpx9c",
+    "s": 372
+   },
+   {
+    "t": "Heyata Pêxember – 21",
+    "yt": "O2EAMF_rRP8",
+    "s": 1812
+   },
+   {
+    "t": "Vahyin İzinde – 23",
+    "yt": "pZcDdd-ySRw",
+    "s": 738
+   },
+   {
+    "t": "Rahmet Elçileri – 21",
+    "yt": "AWv-cvzdxtA",
+    "s": 1679
+   },
+   {
+    "t": "Kur'an Dersleri – 45",
+    "yt": "zfOoZZdaHCc",
+    "s": 237
+   },
+   {
+    "t": "Heyata Pêxember – 22",
+    "yt": "5GlMGREHdeE",
+    "s": 1778
+   },
+   {
+    "t": "Vahyin İzinde – 24",
+    "yt": "XSao4iPShzA",
+    "s": 622
+   },
+   {
+    "t": "Rahmet Elçileri – 22",
+    "yt": "Q9-MXyBTWDE",
+    "s": 1774
+   },
+   {
+    "t": "Kur'an Dersleri – 48",
+    "yt": "9IEEKcKe_HY",
+    "s": 147
+   },
+   {
+    "t": "Heyata Pêxember – 23",
+    "yt": "vpcGT1IxI9A",
+    "s": 1785
+   },
+   {
+    "t": "Vahyin İzinde – 25",
+    "yt": "idnuIcUKOk8",
+    "s": 260
+   },
+   {
+    "t": "Rahmet Elçileri – 23",
+    "yt": "yWizmGFDW3g",
+    "s": 1614
+   },
+   {
+    "t": "Heyata Pêxember – 24",
+    "yt": "Vx55jLjCCSY",
+    "s": 1741
+   },
+   {
+    "t": "Vahyin İzinde – 28",
+    "yt": "4w3cVQECMMA",
+    "s": 373
+   },
+   {
+    "t": "Rahmet Elçileri – 24",
+    "yt": "dUh3Eh5ltkM",
+    "s": 1729
+   },
+   {
+    "t": "Heyata Pêxember – 25",
+    "yt": "Kk-zVvwF0jk",
+    "s": 1769
+   },
+   {
+    "t": "Rahmet Elçileri – 25",
+    "yt": "4pn4hosk1WI",
+    "s": 1842
+   },
+   {
+    "t": "Heyata Pêxember – 26",
+    "yt": "GfF_wY9p9EQ",
+    "s": 1652
+   },
+   {
+    "t": "Rahmet Elçileri – 26",
+    "yt": "Ad-PpmXl5M8",
+    "s": 1801
+   },
+   {
+    "t": "Heyata Pêxember – 27",
+    "yt": "F1-dmbvcsDI",
+    "s": 1725
+   },
+   {
+    "t": "Rahmet Elçileri – 27",
+    "yt": "461Sd61Jis8",
+    "s": 1689
+   },
+   {
+    "t": "Heyata Pêxember – 28",
+    "yt": "doNwPVukwjU",
+    "s": 1774
+   },
+   {
+    "t": "Rahmet Elçileri – 28",
+    "yt": "2uPayEOMXdc",
+    "s": 1907
+   },
+   {
+    "t": "Heyata Pêxember – 29",
+    "yt": "DZqKWKRfcrY",
+    "s": 1753
+   },
+   {
+    "t": "Rahmet Elçileri – 29",
+    "yt": "z5X7jajSGhU",
+    "s": 1972
+   },
+   {
+    "t": "Rahmet Elçileri – 30",
+    "yt": "dJZDreEMbso",
+    "s": 2016
+   },
+   {
+    "t": "Rahmet Elçileri – 31",
+    "yt": "1QRJX8S92Wo",
+    "s": 1992
+   },
+   {
+    "t": "Rahmet Elçileri – 32",
+    "yt": "bNISC_GFVd0",
+    "s": 2026
+   }
+  ],
+  "belgesel": [
+   {
+    "t": "Li Bin Dara Zeytûnê",
+    "yt": "y6_Ye4CvhYg",
+    "s": 3111
+   },
+   {
+    "t": "Şêxê Zirav",
+    "yt": "mLSQ2ZJ2cx4",
+    "s": 1705
+   },
+   {
+    "t": "Newala Xursê",
+    "yt": "P1wy_4-p_iI",
+    "s": 1363
+   },
+   {
+    "t": "Pîr Kureyş",
+    "yt": "UqcOXx_ULNo",
+    "s": 1483
+   },
+   {
+    "t": "Hespên Rehwan",
+    "yt": "hFZN2yD-nAk",
+    "s": 1664
+   },
+   {
+    "t": "Devîya Fadıl",
+    "yt": "u1d1y-f9jZo",
+    "s": 1462
+   },
+   {
+    "t": "Zivzik (Hinarên Zivzikê)",
+    "yt": "eGhwuWXB99w",
+    "s": 1458
+   },
+   {
+    "t": "Şaqul",
+    "yt": "u2thbYeR42A",
+    "s": 1592
+   },
+   {
+    "t": "Mizgefta Xerabe",
+    "yt": "Y1eZyMmB4OU",
+    "s": 1568
+   },
+   {
+    "t": "Lingên Bixêr",
+    "yt": "f6t3GMdvCx0",
+    "s": 1718
+   },
+   {
+    "t": "Bîranîna Tûrabdîn Seyîd Hemdîya",
+    "yt": "e2PwD6FM6ZY",
+    "s": 1961
+   },
+   {
+    "t": "Bacinê",
+    "yt": "DhVQLmhiKAg",
+    "s": 1542
+   },
+   {
+    "t": "Milyaketên Qerejdaxê",
+    "yt": "OvJNUkPN1uU",
+    "s": 1798
+   },
+   {
+    "t": "ZÊWA GIRÊ ÊLIM (ALİM DAĞI BELGESELİ)",
+    "yt": "aiQLdDfTwQc",
+    "s": 1526
+   },
+   {
+    "t": "DERMALE (BESİ)",
+    "yt": "G5X6PE_UoeE",
+    "s": 1509
+   },
+   {
+    "t": "EKPRÊSA BEHRA WANÊ BEŞA 2 (VAN GÖLÜ EXPRESİ)",
+    "yt": "Lfz_tv7deXM",
+    "s": 2688
+   },
+   {
+    "t": "Belgefîlma Diyadînê",
+    "yt": "WkduGDmwUwM",
+    "s": 2120
+   },
+   {
+    "t": "Belgefîlma Perwariyê",
+    "yt": "4qvlUQnU5po",
+    "s": 2186
+   },
+   {
+    "t": "BEREKETA AVÊ (SUYUN BEREKETÎ)",
+    "yt": "NFS34AzHZXg",
+    "s": 1869
+   },
+   {
+    "t": "GERMAVA AXAÇURÊ (KAPLICALAR)",
+    "yt": "OeBSgiYlIkY",
+    "s": 1471
+   },
+   {
+    "t": "Qamîşê Xelatê (AHLAT SAZLIKLARI)",
+    "yt": "c4LfTJ2cM5E",
+    "s": 1492
+   },
+   {
+    "t": "Şehram Nazeri",
+    "yt": "uivANdfyB-Q",
+    "s": 2727
+   },
+   {
+    "t": "XALXALÎ (HALHAL)",
+    "yt": "9AxIfpuC024",
+    "s": 1584
+   },
+   {
+    "t": "BELGEFÎLMA SİRACEDDİN ÖZTOPRAK",
+    "yt": "iBQeD59FweI",
+    "s": 1946
+   },
+   {
+    "t": "BELGEFÎLMA ÇAVÊN LI RÊ  (YOLUNU GÖZLERKEN)",
+    "yt": "kSh03HT_sQs",
+    "s": 2072
+   },
+   {
+    "t": "ÇÎROKA MAMOSTEYÊ COTKAR (BİR ÖĞRETMENİN SIRADIŞI HİKAYESİ)",
+    "yt": "TwIGudjhbxs",
+    "s": 1235
+   },
+   {
+    "t": "Ekspêresa Behra Vanê - Beşa1.",
+    "yt": "AZC5MW3pgfE",
+    "s": 2655
+   },
+   {
+    "t": "JÎYANA REŞ Û SPÎ (SİYAH BEYAZ YAŞAM)",
+    "yt": "2Le-L3VscjM",
+    "s": 1691
+   },
+   {
+    "t": "ŞULE YÜKSEL ŞENLER BELGESELİ (TÜRKÇE ALTYAZILI)",
+    "yt": "ksmxb3-ppfU",
+    "s": 1806
+   },
+   {
+    "t": "Fevziye Nuroğlu Belgeseli (Türkçe)",
+    "yt": "BH0x8atrfAM",
+    "s": 2321
+   },
+   {
+    "t": "ELIYÊ EVDILREHMAN",
+    "yt": "l-X8fwaAtuo",
+    "s": 3210
+   },
+   {
+    "t": "ELIYÊ EVDILREHMAN",
+    "yt": "l-X8fwaAtuo",
+    "s": 3210
+   },
+   {
+    "t": "BERBANG (ŞAFAK)",
+    "yt": "X2lGYv7HTlU",
+    "s": 4039
+   },
+   {
+    "t": "ÇÎROKA SÛRÊ (SURUN HİKAYESİ)",
+    "yt": "-a7jhPuCo78",
+    "s": 1888
+   },
+   {
+    "t": "GEZO",
+    "yt": "wZDSORJd2Yc",
+    "s": 1113
+   },
+   {
+    "t": "DEMA MEHSERE (BAĞ BOZUMU)",
+    "yt": "Hr5Nc49m3GY",
+    "s": 1608
+   },
+   {
+    "t": "BELGEFÎLMA ŞULE YÜKSEL ŞENLER(ŞULE YÜKSEL ŞENLER BELGESELİ)",
+    "yt": "sN8zxwZIi5U",
+    "s": 1854
+   },
+   {
+    "t": "Belgefîlma Şêx Xelîl Serdefî",
+    "yt": "XUfSM9jJZ98",
+    "s": 1787
+   },
+   {
+    "t": "BELGEFÎLMA MUSTAFA UZAN (MUSTAFA UZAN BELGESELİ)",
+    "yt": "UdHuYuXNPMI",
+    "s": 1824
+   },
+   {
+    "t": "Belgefîlma Naci Orhan",
+    "yt": "ObTW2WHkH6M",
+    "s": 3334
+   },
+   {
+    "t": "MEHMET AKİF ERSOY BELGESELİ",
+    "yt": "oEpTSIz1udg",
+    "s": 1705
+   },
+   {
+    "t": "FEVZİYE NUROĞLU",
+    "yt": "sDK3nDVDN8g",
+    "s": 2318
+   },
+   {
+    "t": "KIRKIŞLA (GUNDÊ QEREQIŞLE)",
+    "yt": "9uepLG7oG3o",
+    "s": 3560
+   }
   ]
  }
 }

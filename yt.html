@@ -39,6 +39,7 @@ function run(m) {
   if (!player) return;
   try {
     if (m.cmd === "loadPlaylist") player.loadPlaylist(m.list, m.index || 0, m.start || 0);
+    else if (m.cmd === "seekTo") player.seekTo(m.s, true);
     else if (m.cmd === "unloadModule") player.unloadModule(m.name);
     else if (m.cmd === "destroy") { player.destroy(); player = null; }
     else if (typeof player[m.cmd] === "function") player[m.cmd]();
