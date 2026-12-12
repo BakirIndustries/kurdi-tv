@@ -1,5 +1,5 @@
 {
- "version": 202612122130,
+ "version": 202612122200,
  "updated": "2026-12-12",
  "note": "Senderliste für die App Kurdî TV. Nur offizielle, frei ausgelieferte Quellen der Sender.",
  "channels": [
@@ -128,7 +128,8 @@
    "group": "Tirkî",
    "name": "Ülke TV",
    "type": "youtube",
-   "channel": "UCi65FGbYYj-OzJm2luB_fNQ"
+   "channel": "UCi65FGbYYj-OzJm2luB_fNQ",
+   "samsung": false
   },
   {
    "group": "Tirkî",
@@ -172,7 +173,8 @@
    "group": "Tirkî",
    "name": "Kanal 7",
    "type": "youtube",
-   "channel": "UCcSTvyzpNjH__VgvDSArSEw"
+   "channel": "UCcSTvyzpNjH__VgvDSArSEw",
+   "samsung": false
   },
   {
    "group": "Tirkî",
