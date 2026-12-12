@@ -1,25 +1,78 @@
 {
- "version": 202612122300,
+ "version": 202612122330,
  "updated": "2026-12-12",
  "note": "Senderliste für die App Kurdî TV. Nur offizielle, frei ausgelieferte Quellen der Sender.",
  "channels": [
   {
+   "group": "Nûçe",
+   "name": "Stêrk TV",
+   "type": "stream",
+   "url": "https://zindi.sterk.tv/live/sterk.m3u8",
+   "note": "kurmancî"
+  },
+  {
+   "group": "Nûçe",
+   "name": "Çira TV",
+   "type": "stream",
+   "url": "https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8",
+   "note": "kurmancî"
+  },
+  {
+   "group": "Nûçe",
+   "name": "TRT Haber",
+   "type": "stream",
+   "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
+   "note": "tirkî"
+  },
+  {
+   "group": "Nûçe",
+   "name": "TRT Türk",
+   "type": "stream",
+   "url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
+   "note": "tirkî"
+  },
+  {
+   "group": "Nûçe",
+   "name": "A Haber",
+   "type": "stream",
+   "url": "https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8",
+   "note": "tirkî"
+  },
+  {
+   "group": "Nûçe",
+   "name": "24 TV",
+   "type": "stream",
+   "url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
+   "note": "tirkî"
+  },
+  {
+   "group": "Nûçe",
+   "name": "TGRT Haber",
+   "type": "stream",
+   "url": "https://canli.tgrthaber.com/tgrt.m3u8",
+   "note": "tirkî"
+  },
+  {
+   "group": "Nûçe",
+   "name": "NTV",
+   "type": "youtube",
+   "channel": "UC9TDTjbOjFB9jADmPhSAPsw",
+   "note": "tirkî"
+  },
+  {
+   "group": "Nûçe",
+   "name": "Ülke TV",
+   "type": "youtube",
+   "channel": "UCi65FGbYYj-OzJm2luB_fNQ",
+   "samsung": false,
+   "note": "tirkî"
+  },
+  {
    "group": "Kurdî",
    "name": "TRT Kurdî",
    "type": "stream",
-   "url": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8"
-  },
-  {
-   "group": "Kurdî",
-   "name": "Stêrk TV",
-   "type": "stream",
-   "url": "https://zindi.sterk.tv/live/sterk.m3u8"
-  },
-  {
-   "group": "Kurdî",
-   "name": "Çira TV",
-   "type": "stream",
-   "url": "https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8"
+   "url": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8",
+   "start": true
   },
   {
    "group": "Kurdî",
@@ -33,49 +86,6 @@
    "name": "TRT 1",
    "type": "stream",
    "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8"
-  },
-  {
-   "group": "Tirkî",
-   "name": "TRT Haber",
-   "type": "stream",
-   "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8"
-  },
-  {
-   "group": "Tirkî",
-   "name": "TRT Türk",
-   "type": "stream",
-   "url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8"
-  },
-  {
-   "group": "Tirkî",
-   "name": "A Haber",
-   "type": "stream",
-   "url": "https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8"
-  },
-  {
-   "group": "Tirkî",
-   "name": "24 TV",
-   "type": "stream",
-   "url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8"
-  },
-  {
-   "group": "Tirkî",
-   "name": "TGRT Haber",
-   "type": "stream",
-   "url": "https://canli.tgrthaber.com/tgrt.m3u8"
-  },
-  {
-   "group": "Tirkî",
-   "name": "NTV",
-   "type": "youtube",
-   "channel": "UC9TDTjbOjFB9jADmPhSAPsw"
-  },
-  {
-   "group": "Tirkî",
-   "name": "Ülke TV",
-   "type": "youtube",
-   "channel": "UCi65FGbYYj-OzJm2luB_fNQ",
-   "samsung": false
   },
   {
    "group": "Tirkî",
