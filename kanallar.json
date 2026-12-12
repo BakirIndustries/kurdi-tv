@@ -1,5 +1,5 @@
 {
- "version": 202612122200,
+ "version": 202612122300,
  "updated": "2026-12-12",
  "note": "Senderliste für die App Kurdî TV. Nur offizielle, frei ausgelieferte Quellen der Sender.",
  "channels": [
@@ -11,69 +11,15 @@
   },
   {
    "group": "Kurdî",
-   "name": "Rudaw",
-   "type": "stream",
-   "url": "https://live.rudaw.net/hls/rudaw-tv/master.m3u8"
-  },
-  {
-   "group": "Kurdî",
-   "name": "Kurdistan 24",
-   "type": "youtube",
-   "channel": "UC3RHl2mbrQbHeXdY15NmXZw"
-  },
-  {
-   "group": "Kurdî",
    "name": "Stêrk TV",
    "type": "stream",
    "url": "https://zindi.sterk.tv/live/sterk.m3u8"
   },
   {
    "group": "Kurdî",
-   "name": "Ronahî TV",
-   "type": "stream",
-   "url": "https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8"
-  },
-  {
-   "group": "Kurdî",
-   "name": "Jin TV",
-   "type": "stream",
-   "url": "https://live.jintv.org/medialive/jintv.m3u8"
-  },
-  {
-   "group": "Kurdî",
-   "name": "Waar TV",
-   "type": "stream",
-   "url": "https://live.kwikmotion.com/waarmedialive/waarmedia.smil/playlist.m3u8"
-  },
-  {
-   "group": "Kurdî",
-   "name": "Kurdistan TV",
-   "type": "stream",
-   "url": "https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8"
-  },
-  {
-   "group": "Kurdî",
    "name": "Çira TV",
    "type": "stream",
    "url": "https://hlspackager.akamaized.net/live/DB/CIRA_TV/HLS/CIRA_TV.m3u8"
-  },
-  {
-   "group": "Kurdî",
-   "name": "Channel 8",
-   "type": "youtube",
-   "channel": "UCyiCoV4uQyjfhdu3EmQpJEg"
-  },
-  {
-   "group": "Kurdî",
-   "name": "Sercem TV",
-   "type": "stream",
-   "url": "https://canli.sercemtv.com.tr/hls/0/stream.m3u8"
-  },
-  {
-   "group": "Kurdî",
-   "name": "Payam TV",
-   "type": "stream",
-   "url": "https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8"
   },
   {
    "group": "Kurdî",
@@ -224,7 +170,7 @@
    "name": "Haci Kurdî",
    "type": "tv",
    "prog": "kurdi",
-   "note": "bi kurdî, 24 saet"
+   "note": "kurmancî, 24 saet"
   },
   {
    "group": "Kanalên Haci",
@@ -282,10 +228,10 @@
   },
   {
    "group": "Radyo",
-   "name": "TRT Radyo 6",
+   "name": "TRT Kurdî Radyo",
    "type": "stream",
    "url": "https://radio-trtradyo6.medya.trt.com.tr/master.m3u8",
-   "note": "radyo"
+   "note": "radyo, kurmancî (carinan zazakî)"
   },
   {
    "group": "Radyo",
@@ -375,13 +321,6 @@
    "name": "Çîrokên Qerejdaxê",
    "type": "playlist",
    "list": "PLE4c99hMVnPG_9KGBtGf8Ku0WlB2bv7HJ"
-  },
-  {
-   "group": "Çand û kevneşopî",
-   "name": "Deyiri Zazaki",
-   "type": "playlist",
-   "list": "PLE4c99hMVnPG-geqAUiyrHHIdkDvU9dAl",
-   "note": "zazakî"
   },
   {
    "group": "Fîlm û rêzefîlm",
