@@ -1,5 +1,5 @@
 {
- "version": 202612142105,
+ "version": 202612142113,
  "updated": "2026-12-14",
  "note": "Haci TV 2 (Test) – nur offizielle Quellen, Kurmancî und Türkisch",
  "channels": [
@@ -558,6 +558,24 @@
    "logo": "https://i.imgur.com/a5nW3HU.png"
   },
   {
+   "group": "Muzîk",
+   "name": "Number1 Türk",
+   "type": "stream",
+   "url": "https://number1.radyotvonline.net/hls/play/number1_turk_tv.m3u8",
+   "cat": "muzik",
+   "q": "720x576",
+   "note": "tirkî"
+  },
+  {
+   "group": "Muzîk",
+   "name": "Dost TV",
+   "type": "stream",
+   "url": "https://dost.stream.emsal.im/tv/live.m3u8",
+   "cat": "muzik",
+   "q": "720x576",
+   "note": "tirkî"
+  },
+  {
    "group": "Dîn û Quran",
    "name": "Elîfba: Kur'an Öğreniyorum",
    "type": "playlist",
@@ -594,6 +612,15 @@
    "type": "youtube",
    "channel": "UClPSWo5-c28YaFzUawH_oHA",
    "cat": "din"
+  },
+  {
+   "group": "Dîn û Quran",
+   "name": "Lalegül TV",
+   "type": "stream",
+   "url": "https://lbl.netmedya.net/hls/lalegultv.m3u8",
+   "cat": "din",
+   "q": "1280x720",
+   "note": "tirkî"
   },
   {
    "group": "Kurdî",
@@ -687,6 +714,24 @@
    "type": "playlist",
    "list": "PLE4c99hMVnPG_9KGBtGf8Ku0WlB2bv7HJ",
    "cat": "cand"
+  },
+  {
+   "group": "Çand û kevneşopî",
+   "name": "Agro TV (çandinî / tarım)",
+   "type": "stream",
+   "url": "https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8",
+   "cat": "cand",
+   "q": "1920x1080",
+   "note": "tirkî"
+  },
+  {
+   "group": "Çand û kevneşopî",
+   "name": "Çiftçi TV",
+   "type": "stream",
+   "url": "https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8",
+   "cat": "cand",
+   "q": "1280x720",
+   "note": "tirkî"
   },
   {
    "group": "Amedspor",
