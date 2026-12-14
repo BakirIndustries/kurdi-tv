@@ -1,5 +1,5 @@
 {
- "version": 202612142113,
+ "version": 202612142128,
  "updated": "2026-12-14",
  "note": "Haci TV 2 (Test) – nur offizielle Quellen, Kurmancî und Türkisch",
  "channels": [
@@ -35,7 +35,8 @@
    "note": "tirkî",
    "cat": "nuce",
    "q": "2560x1440",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png"
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TRT_Haber_Eyl%C3%BCl_2020_Logo.svg/960px-TRT_Haber_Eyl%C3%BCl_2020_Logo.svg.png",
+   "sat": "TRT HABER HD"
   },
   {
    "group": "Nûçe",
@@ -43,7 +44,8 @@
    "type": "stream",
    "url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
    "note": "tirkî",
-   "cat": "nuce"
+   "cat": "nuce",
+   "sat": "TRT TURK HD"
   },
   {
    "group": "Nûçe",
@@ -57,7 +59,8 @@
     "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8"
    ],
    "q": "1920x1080",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png"
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ahaber_Logo.png",
+   "sat": "A HABER"
   },
   {
    "group": "Nûçe",
@@ -65,7 +68,8 @@
    "type": "stream",
    "url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
    "note": "tirkî",
-   "cat": "nuce"
+   "cat": "nuce",
+   "sat": "24 HD"
   },
   {
    "group": "Nûçe",
@@ -73,7 +77,8 @@
    "type": "stream",
    "url": "https://canli.tgrthaber.com/tgrt.m3u8",
    "note": "tirkî",
-   "cat": "nuce"
+   "cat": "nuce",
+   "sat": "TGRT HABER HD"
   },
   {
    "group": "Nûçe",
@@ -89,9 +94,9 @@
    "name": "Ülke TV",
    "type": "youtube",
    "channel": "UCi65FGbYYj-OzJm2luB_fNQ",
-   "samsung": false,
    "note": "tirkî",
-   "cat": "nuce"
+   "cat": "nuce",
+   "sat": "ULKE TV HD"
   },
   {
    "group": "Nûçe",
@@ -101,7 +106,8 @@
    "note": "tirkî",
    "cat": "nuce",
    "q": "1920x1080",
-   "logo": "https://i.imgur.com/xM0HA30.png"
+   "logo": "https://i.imgur.com/xM0HA30.png",
+   "sat": "HALK TV"
   },
   {
    "group": "Nûçe",
@@ -109,7 +115,8 @@
    "type": "stream",
    "url": "https://sozcutv-live.daioncdn.net/sozcutv/sozcutv.m3u8",
    "note": "tirkî",
-   "cat": "nuce"
+   "cat": "nuce",
+   "sat": "SZC"
   },
   {
    "group": "Nûçe",
@@ -117,7 +124,8 @@
    "type": "stream",
    "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8",
    "note": "tirkî",
-   "cat": "nuce"
+   "cat": "nuce",
+   "sat": "FLASH HABER HD"
   },
   {
    "group": "Nûçe",
@@ -140,6 +148,42 @@
    "logo": "https://ilketv.com.tr/wp-content/uploads/2024/06/logo.png"
   },
   {
+   "group": "Nûçe",
+   "name": "Habertürk",
+   "type": "sat",
+   "sat": "HABERTURK HD",
+   "cat": "nuce",
+   "q": "1920x1080",
+   "note": "satelît"
+  },
+  {
+   "group": "Nûçe",
+   "name": "Haber Global",
+   "type": "sat",
+   "sat": "HABER GLOBAL HD",
+   "cat": "nuce",
+   "q": "1920x1080",
+   "note": "satelît"
+  },
+  {
+   "group": "Nûçe",
+   "name": "CNN Türk",
+   "type": "sat",
+   "sat": "CNN TÜRK HD",
+   "cat": "nuce",
+   "q": "1920x1080",
+   "note": "satelît"
+  },
+  {
+   "group": "Nûçe",
+   "name": "Tele 1",
+   "type": "sat",
+   "sat": "TELE 1 HD",
+   "cat": "nuce",
+   "q": "1920x1080",
+   "note": "satelît"
+  },
+  {
    "group": "Kurdî",
    "name": "TRT Kurdî",
    "type": "stream",
@@ -147,7 +191,8 @@
    "start": true,
    "cat": "kurdi",
    "q": "2560x1440",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png"
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png",
+   "sat": "TRT KURDI HD"
   },
   {
    "group": "Tirkî",
@@ -156,7 +201,8 @@
    "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8",
    "cat": "tirki",
    "q": "2560x1440",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png"
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png",
+   "sat": "TRT1 HD"
   },
   {
    "group": "Tirkî",
@@ -165,7 +211,8 @@
    "url": "https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8",
    "cat": "tirki",
    "q": "1920x1080",
-   "logo": "https://i.imgur.com/wlfyj5l.png"
+   "logo": "https://i.imgur.com/wlfyj5l.png",
+   "sat": "KANAL 7 AVRUPA HD"
   },
   {
    "group": "Tirkî",
@@ -235,7 +282,8 @@
    "cat": "tirki",
    "q": "1920x1080",
    "note": "tirkî",
-   "logo": "https://i.imgur.com/uykIdML.png"
+   "logo": "https://i.imgur.com/uykIdML.png",
+   "sat": "BEYAZ TV HD"
   },
   {
    "group": "Tirkî",
@@ -245,7 +293,8 @@
    "cat": "tirki",
    "q": "1920x1080",
    "note": "tirkî",
-   "logo": "https://i.imgur.com/UpsQsbd.png"
+   "logo": "https://i.imgur.com/UpsQsbd.png",
+   "sat": "TV 4 HD"
   },
   {
    "group": "Tirkî",
@@ -255,7 +304,8 @@
    "cat": "tirki",
    "q": "1920x1080",
    "note": "tirkî",
-   "logo": "https://www.bikanal.com/frontend/img/logo.webp"
+   "logo": "https://www.bikanal.com/frontend/img/logo.webp",
+   "sat": "BI KANAL"
   },
   {
    "group": "Tirkî",
@@ -265,7 +315,8 @@
    "cat": "tirki",
    "q": "1920x1080",
    "note": "tirkî",
-   "logo": "https://i.imgur.com/agn47sQ.png"
+   "logo": "https://i.imgur.com/agn47sQ.png",
+   "sat": "360 HD"
   },
   {
    "group": "Tirkî",
@@ -275,7 +326,98 @@
    "cat": "tirki",
    "q": "1920x1080",
    "note": "tirkî",
-   "logo": "https://i.imgur.com/rhU6j9I.png"
+   "logo": "https://i.imgur.com/rhU6j9I.png",
+   "sat": "EDESSA TV"
+  },
+  {
+   "group": "Tirkî",
+   "name": "Show Türk",
+   "type": "sat",
+   "sat": "SHOW TURK HD",
+   "cat": "tirki",
+   "q": "1920x1080",
+   "note": "satelît"
+  },
+  {
+   "group": "Tirkî",
+   "name": "ATV Avrupa",
+   "type": "sat",
+   "sat": "atv avrupa",
+   "cat": "tirki",
+   "q": null,
+   "note": "satelît"
+  },
+  {
+   "group": "Tirkî",
+   "name": "Euro D",
+   "type": "sat",
+   "sat": "EURO D HD",
+   "cat": "tirki",
+   "q": "1920x1080",
+   "note": "satelît"
+  },
+  {
+   "group": "Tirkî",
+   "name": "Euro Star",
+   "type": "sat",
+   "sat": "EUROSTAR",
+   "cat": "tirki",
+   "q": null,
+   "note": "satelît"
+  },
+  {
+   "group": "Tirkî",
+   "name": "TV8 Int",
+   "type": "sat",
+   "sat": "TV 8 INT",
+   "cat": "tirki",
+   "q": null,
+   "note": "satelît"
+  },
+  {
+   "group": "Tirkî",
+   "name": "Show Max",
+   "type": "sat",
+   "sat": "SHOW MAX HD",
+   "cat": "tirki",
+   "q": "1920x1080",
+   "note": "satelît"
+  },
+  {
+   "group": "Tirkî",
+   "name": "Bengü Türk",
+   "type": "sat",
+   "sat": "BENGÜ TÜRK HD",
+   "cat": "tirki",
+   "q": "1920x1080",
+   "note": "satelît"
+  },
+  {
+   "group": "Tirkî",
+   "name": "Kanal Urfa",
+   "type": "sat",
+   "sat": "KANAL URFA",
+   "cat": "tirki",
+   "q": null,
+   "note": "satelît"
+  },
+  {
+   "group": "Tirkî",
+   "name": "Güneydoğu TV",
+   "type": "sat",
+   "sat": "GUNEYDOGU TV",
+   "cat": "tirki",
+   "q": null,
+   "note": "satelît"
+  },
+  {
+   "group": "Tirkî",
+   "name": "Van TV",
+   "type": "sat",
+   "sat": "VAN TV",
+   "cat": "tirki",
+   "q": null,
+   "note": "satelît"
   },
   {
    "group": "Fîlm",
@@ -286,6 +428,24 @@
    "q": "1920x1080",
    "note": "tirkî",
    "logo": "https://www.cine1.com.tr/img/cine1loogo.png"
+  },
+  {
+   "group": "Belgefîlm",
+   "name": "TRT Belgesel",
+   "type": "sat",
+   "sat": "TRT BELGESEL HD",
+   "cat": "belgesel",
+   "q": "1920x1080",
+   "note": "satelît"
+  },
+  {
+   "group": "Belgefîlm",
+   "name": "TGRT Belgesel",
+   "type": "sat",
+   "sat": "TGRT BELGESEL HD",
+   "cat": "belgesel",
+   "q": "1920x1080",
+   "note": "satelît"
   },
   {
    "group": "Kanalên Haci",
@@ -515,7 +675,8 @@
    "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
    "cat": "muzik",
    "q": "2560x1440",
-   "logo": "https://i.imgur.com/JgUzRH8.png"
+   "logo": "https://i.imgur.com/JgUzRH8.png",
+   "sat": "TRT MUZIK HD"
   },
   {
    "group": "Muzîk",
@@ -573,7 +734,8 @@
    "url": "https://dost.stream.emsal.im/tv/live.m3u8",
    "cat": "muzik",
    "q": "720x576",
-   "note": "tirkî"
+   "note": "tirkî",
+   "sat": "DOST TV"
   },
   {
    "group": "Dîn û Quran",
@@ -604,14 +766,16 @@
    "name": "Diyanet TV",
    "type": "youtube",
    "channel": "UC3d1AdmvAP6Jq16-WpD086g",
-   "cat": "din"
+   "cat": "din",
+   "sat": "DIYANET TV HD"
   },
   {
    "group": "Dîn û Quran",
    "name": "Semerkand TV",
    "type": "youtube",
    "channel": "UClPSWo5-c28YaFzUawH_oHA",
-   "cat": "din"
+   "cat": "din",
+   "sat": "SEMERKAND HD"
   },
   {
    "group": "Dîn û Quran",
@@ -620,7 +784,17 @@
    "url": "https://lbl.netmedya.net/hls/lalegultv.m3u8",
    "cat": "din",
    "q": "1280x720",
-   "note": "tirkî"
+   "note": "tirkî",
+   "sat": "LALEGUL TV"
+  },
+  {
+   "group": "Dîn û Quran",
+   "name": "Rehber TV",
+   "type": "sat",
+   "sat": "REHBER TV HD",
+   "cat": "din",
+   "q": "1920x1080",
+   "note": "satelît"
   },
   {
    "group": "Kurdî",
@@ -630,7 +804,8 @@
    "note": "zarok",
    "cat": "zarok",
    "q": "1920x1080",
-   "logo": "https://i.imgur.com/o0eevnb.png"
+   "logo": "https://i.imgur.com/o0eevnb.png",
+   "sat": "ZAROK TV"
   },
   {
    "group": "Tirkî",
@@ -640,7 +815,8 @@
    "note": "çocuk",
    "cat": "zarok",
    "q": "2560x1440",
-   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png"
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/TRT_%C3%87ocuk_logo_%282021%29.svg/960px-TRT_%C3%87ocuk_logo_%282021%29.svg.png",
+   "sat": "TRT COCUK HD"
   },
   {
    "group": "Tirkî",
@@ -722,7 +898,8 @@
    "url": "https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8",
    "cat": "cand",
    "q": "1920x1080",
-   "note": "tirkî"
+   "note": "tirkî",
+   "sat": "AGRO TV"
   },
   {
    "group": "Çand û kevneşopî",
@@ -731,7 +908,35 @@
    "url": "https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8",
    "cat": "cand",
    "q": "1280x720",
-   "note": "tirkî"
+   "note": "tirkî",
+   "sat": "CIFTCI TV"
+  },
+  {
+   "group": "Çand û kevneşopî",
+   "name": "Köy TV",
+   "type": "sat",
+   "sat": "KOY TV",
+   "cat": "cand",
+   "q": null,
+   "note": "satelît"
+  },
+  {
+   "group": "Çand û kevneşopî",
+   "name": "Tarım Orman Ekranı",
+   "type": "sat",
+   "sat": "TARIM ORMAN EKRANI HD",
+   "cat": "cand",
+   "q": "1920x1080",
+   "note": "satelît"
+  },
+  {
+   "group": "Çand û kevneşopî",
+   "name": "Ekin Türk",
+   "type": "sat",
+   "sat": "EKINTURK TV",
+   "cat": "cand",
+   "q": null,
+   "note": "satelît"
   },
   {
    "group": "Amedspor",
@@ -750,6 +955,24 @@
    "androidPkg": "com.digiturkplayyd.androidbox.firetv.stick",
    "note": "Digiturk Spor",
    "cat": "spor"
+  },
+  {
+   "group": "Werzîş",
+   "name": "TRT Spor",
+   "type": "sat",
+   "sat": "TRT SPOR HD",
+   "cat": "spor",
+   "q": "1920x1080",
+   "note": "satelît"
+  },
+  {
+   "group": "Werzîş",
+   "name": "HT Spor",
+   "type": "sat",
+   "sat": "HT SPOR HD",
+   "cat": "spor",
+   "q": "1920x1080",
+   "note": "satelît"
   },
   {
    "group": "Tirkî",
