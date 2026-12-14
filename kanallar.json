@@ -1,6 +1,6 @@
 {
- "version": 202612130000,
- "updated": "2026-12-12",
+ "version": 202612141804,
+ "updated": "2026-12-14",
  "note": "Senderliste für die App Kurdî TV. Nur offizielle, frei ausgelieferte Quellen der Sender.",
  "channels": [
   {
@@ -1414,115 +1414,134 @@
     "t": "Bir Tas Çorba",
     "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Bir_Tas_%C3%87orba_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 4955,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Bir Çift Çizme",
     "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Bir_%C3%87ift_%C3%87izme_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 3715,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Canım Kardeşim",
     "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Can%C4%B1m_Karde%C5%9Fim_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5211,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Eden Bulur",
     "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Eden_Bulur_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5159,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Fadime'nin Destanı",
     "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Fadime%27_nin_Destan%C4%B1_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5215,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Feride",
     "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Feride_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5230,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Gözlerim Sende Kalacak",
     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/G%C3%B6zlerim_Sende_Kalacak_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 4668,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Hazine",
     "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Hazine_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5020,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Kabe Yollarında",
     "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Kabe_Yollar%C4%B1nda_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5374,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Kalbin Dili",
     "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Kalbin_Dili_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5182,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Küçük Kalpler",
     "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/K%C3%BC%C3%A7%C3%BCk_Kalpler_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5383,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Nene",
     "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Nene_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 4932,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Rızk",
     "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/R%C4%B1zk_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 4936,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Secde",
     "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Secde_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5247,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Tövbekar",
     "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/T%C3%B6vbekar_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 3773,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Vali",
     "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Vali_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 4933,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Veysel Karani",
     "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Veysel_Karani_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5392,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Yetim Hakkı",
     "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Yetim_Hakk%C4%B1_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 2641,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Ümmü'nün Türküsü",
     "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%C3%9Cmm%C3%BC%27n%C3%BCn_T%C3%BCrk%C3%BCs%C3%BC_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 4515,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    }
   ],
   "sinema": [
@@ -1552,7 +1571,8 @@
     "t": "Bir Tas Çorba",
     "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Bir_Tas_%C3%87orba_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 4955,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Rizgan û Nûrê",
@@ -1563,7 +1583,8 @@
     "t": "Bir Çift Çizme",
     "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Bir_%C3%87ift_%C3%87izme_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 3715,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Derwêşê Evdî",
@@ -1574,7 +1595,8 @@
     "t": "Canım Kardeşim",
     "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Can%C4%B1m_Karde%C5%9Fim_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5211,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Perîşan Xanim û Xelîl Beg - 2",
@@ -1585,7 +1607,8 @@
     "t": "Eden Bulur",
     "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Eden_Bulur_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5159,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Perîşan Xanim û Xelîl Beg -1",
@@ -1596,7 +1619,8 @@
     "t": "Fadime'nin Destanı",
     "src": "https://upload.wikimedia.org/wikipedia/commons/2/25/Fadime%27_nin_Destan%C4%B1_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5215,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Metran Îsa",
@@ -1607,7 +1631,8 @@
     "t": "Feride",
     "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Feride_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5230,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Nêçîrvano",
@@ -1618,7 +1643,8 @@
     "t": "Gözlerim Sende Kalacak",
     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/G%C3%B6zlerim_Sende_Kalacak_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 4668,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Bêmal",
@@ -1629,7 +1655,8 @@
     "t": "Hazine",
     "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Hazine_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5020,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Filîtê Quto",
@@ -1640,7 +1667,8 @@
     "t": "Kabe Yollarında",
     "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Kabe_Yollar%C4%B1nda_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5374,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Sînanê Kirîv",
@@ -1651,7 +1679,8 @@
     "t": "Kalbin Dili",
     "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Kalbin_Dili_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5182,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Besna û Xelîl",
@@ -1662,7 +1691,8 @@
     "t": "Küçük Kalpler",
     "src": "https://upload.wikimedia.org/wikipedia/commons/6/66/K%C3%BC%C3%A7%C3%BCk_Kalpler_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5383,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Hesenê Mala Mûsa",
@@ -1673,7 +1703,8 @@
     "t": "Nene",
     "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Nene_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 4932,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Siyabend û Xecê",
@@ -1684,7 +1715,8 @@
     "t": "Rızk",
     "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/R%C4%B1zk_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 4936,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Îbo Begê Parsînî",
@@ -1695,37 +1727,43 @@
     "t": "Secde",
     "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Secde_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5247,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Tövbekar",
     "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/T%C3%B6vbekar_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 3773,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Vali",
     "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Vali_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 4933,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Veysel Karani",
     "src": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Veysel_Karani_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 5392,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Yetim Hakkı",
     "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/Yetim_Hakk%C4%B1_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 2641,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    },
    {
     "t": "Ümmü'nün Türküsü",
     "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/%C3%9Cmm%C3%BC%27n%C3%BCn_T%C3%BCrk%C3%BCs%C3%BC_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
     "s": 4515,
-    "c": "Kanal 7 · CC BY 3.0"
+    "c": "Kanal 7 · CC BY 3.0",
+    "off": true
    }
   ],
   "kurdi": [
