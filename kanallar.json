@@ -1,5 +1,5 @@
 {
- "version": 202612141804,
+ "version": 202612142059,
  "updated": "2026-12-14",
  "note": "Senderliste für die App Kurdî TV. Nur offizielle, frei ausgelieferte Quellen der Sender.",
  "channels": [
@@ -65,6 +65,27 @@
    "type": "youtube",
    "channel": "UCi65FGbYYj-OzJm2luB_fNQ",
    "samsung": false,
+   "note": "tirkî"
+  },
+  {
+   "group": "Nûçe",
+   "name": "Halk TV",
+   "type": "stream",
+   "url": "https://halktv-live.daioncdn.net/halktv/halktv.m3u8",
+   "note": "tirkî"
+  },
+  {
+   "group": "Nûçe",
+   "name": "Sözcü TV",
+   "type": "stream",
+   "url": "https://sozcutv-live.daioncdn.net/sozcutv/sozcutv.m3u8",
+   "note": "tirkî"
+  },
+  {
+   "group": "Nûçe",
+   "name": "Flash Haber",
+   "type": "stream",
+   "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8",
    "note": "tirkî"
   },
   {
@@ -256,48 +277,6 @@
    "name": "Semerkand TV",
    "type": "youtube",
    "channel": "UClPSWo5-c28YaFzUawH_oHA"
-  },
-  {
-   "group": "Radyo",
-   "name": "TRT Kurdî Radyo",
-   "type": "stream",
-   "url": "https://radio-trtradyo6.medya.trt.com.tr/master.m3u8",
-   "note": "radyo, kurmancî (carinan zazakî)"
-  },
-  {
-   "group": "Radyo",
-   "name": "TRT GAP Radyo",
-   "type": "stream",
-   "url": "https://radio-trtgap.medya.trt.com.tr/master.m3u8",
-   "note": "radyo"
-  },
-  {
-   "group": "Radyo",
-   "name": "TRT Türkü",
-   "type": "stream",
-   "url": "https://rd-trtturku.medya.trt.com.tr/master.m3u8",
-   "note": "radyo"
-  },
-  {
-   "group": "Radyo",
-   "name": "TRT Nağme",
-   "type": "stream",
-   "url": "https://rd-trtnagme.medya.trt.com.tr/master.m3u8",
-   "note": "radyo"
-  },
-  {
-   "group": "Radyo",
-   "name": "TRT Memleketim FM",
-   "type": "stream",
-   "url": "https://radio-trtmemleketimfm.medya.trt.com.tr/master.m3u8",
-   "note": "radyo"
-  },
-  {
-   "group": "Radyo",
-   "name": "Diyanet Kur'an Radyo",
-   "type": "stream",
-   "url": "https://eustr76.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8",
-   "note": "radyo"
   },
   {
    "group": "Çand û kevneşopî",
