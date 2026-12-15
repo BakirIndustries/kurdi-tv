@@ -1,6 +1,6 @@
 {
- "version": 202612142059,
- "updated": "2026-12-14",
+ "version": 202612152210,
+ "updated": "2026-12-15",
  "note": "Senderliste für die App Kurdî TV. Nur offizielle, frei ausgelieferte Quellen der Sender.",
  "channels": [
   {
@@ -57,7 +57,8 @@
    "name": "NTV",
    "type": "youtube",
    "channel": "UC9TDTjbOjFB9jADmPhSAPsw",
-   "note": "tirkî"
+   "note": "tirkî",
+   "off": true
   },
   {
    "group": "Nûçe",
@@ -65,7 +66,8 @@
    "type": "youtube",
    "channel": "UCi65FGbYYj-OzJm2luB_fNQ",
    "samsung": false,
-   "note": "tirkî"
+   "note": "tirkî",
+   "off": true
   },
   {
    "group": "Nûçe",
@@ -144,42 +146,48 @@
    "group": "Tirkî",
    "name": "Star TV",
    "type": "youtube",
-   "channel": "UCsFINj3y7SjBaeUxiSdRjlA"
+   "channel": "UCsFINj3y7SjBaeUxiSdRjlA",
+   "off": true
   },
   {
    "group": "Tirkî",
    "name": "Kanal 7",
    "type": "youtube",
    "channel": "UCcSTvyzpNjH__VgvDSArSEw",
-   "samsung": false
+   "samsung": false,
+   "off": true
   },
   {
    "group": "Tirkî",
    "name": "Yaprak Dökümü 7/24",
    "type": "youtube",
    "channel": "UCi-nK74pBX9Ou66z1j7KYPQ",
-   "note": "dizi"
+   "note": "dizi",
+   "off": true
   },
   {
    "group": "Tirkî",
    "name": "Bir Zamanlar Çukurova 7/24",
    "type": "youtube",
    "channel": "UCdWD3k5SQUGXpHDkioiTFCw",
-   "note": "dizi"
+   "note": "dizi",
+   "off": true
   },
   {
    "group": "Tirkî",
    "name": "Gelin 7/24",
    "type": "youtube",
    "channel": "UC0vRwRiJdcIKoa2bbQZzo2Q",
-   "note": "dizi"
+   "note": "dizi",
+   "off": true
   },
   {
    "group": "Tirkî",
    "name": "Taşacak Bu Deniz 7/24",
    "type": "youtube",
    "channel": "UCx7gLo8iS4ofgNfBENUxWDA",
-   "note": "dizi"
+   "note": "dizi",
+   "off": true
   },
   {
    "group": "Tirkî",
@@ -270,13 +278,15 @@
    "group": "Dîn û Quran",
    "name": "Diyanet TV",
    "type": "youtube",
-   "channel": "UC3d1AdmvAP6Jq16-WpD086g"
+   "channel": "UC3d1AdmvAP6Jq16-WpD086g",
+   "off": true
   },
   {
    "group": "Dîn û Quran",
    "name": "Semerkand TV",
    "type": "youtube",
-   "channel": "UClPSWo5-c28YaFzUawH_oHA"
+   "channel": "UClPSWo5-c28YaFzUawH_oHA",
+   "off": true
   },
   {
    "group": "Çand û kevneşopî",
