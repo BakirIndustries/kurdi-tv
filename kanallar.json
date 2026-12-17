@@ -1,6 +1,6 @@
 {
- "version": 202612152210,
- "updated": "2026-12-15",
+ "version": 202612170852,
+ "updated": "2026-12-17",
  "note": "Senderliste für die App Kurdî TV. Nur offizielle, frei ausgelieferte Quellen der Sender.",
  "channels": [
   {
@@ -12856,7 +12856,8 @@
    {
     "t": "Köyden İndim Şehire 4K Yeşilçam Filmi (Kemal Sunal, Zeki Alasya, Metin",
     "yt": "n_f6rr8uOd8",
-    "s": 4771
+    "s": 4771,
+    "off": true
    },
    {
     "t": "Tosun Paşa | FULL HD",
