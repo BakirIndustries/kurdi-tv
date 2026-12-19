@@ -28,11 +28,11 @@
   "last": "HTTP 200"
  },
  "NTV": {
-  "fails": 5,
+  "fails": 6,
   "last": "nicht live"
  },
  "Ülke TV": {
-  "fails": 5,
+  "fails": 6,
   "last": "nicht live"
  },
  "TRT Kurdî": {
@@ -68,27 +68,27 @@
   "last": "HTTP 200"
  },
  "Star TV": {
-  "fails": 5,
+  "fails": 6,
   "last": "nicht live"
  },
  "Kanal 7": {
-  "fails": 5,
+  "fails": 6,
   "last": "nicht live"
  },
  "Yaprak Dökümü 7/24": {
-  "fails": 5,
+  "fails": 6,
   "last": "nicht live"
  },
  "Bir Zamanlar Çukurova 7/24": {
-  "fails": 5,
+  "fails": 6,
   "last": "nicht live"
  },
  "Gelin 7/24": {
-  "fails": 5,
+  "fails": 6,
   "last": "nicht live"
  },
  "Taşacak Bu Deniz 7/24": {
-  "fails": 5,
+  "fails": 6,
   "last": "nicht live"
  },
  "Digiturk": {
@@ -140,11 +140,11 @@
   "last": "HTTP 200"
  },
  "Diyanet TV": {
-  "fails": 5,
+  "fails": 6,
   "last": "nicht live"
  },
  "Semerkand TV": {
-  "fails": 5,
+  "fails": 6,
   "last": "nicht live"
  },
  "TRT Kurdî Radyo": {
@@ -302,25 +302,25 @@
  "_sendungen": {
   "https://upload.wikimedia.org/wikipedia/commons/5/53/Ament%C3%BC_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 0,
   "https://upload.wikimedia.org/wikipedia/commons/8/84/Baba_Evi_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 0,
-  "https://upload.wikimedia.org/wikipedia/commons/9/9a/Bir_Tas_%C3%87orba_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/4/46/Bir_%C3%87ift_%C3%87izme_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/6/6b/Can%C4%B1m_Karde%C5%9Fim_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/b/b6/Eden_Bulur_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/2/25/Fadime%27_nin_Destan%C4%B1_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/3/3e/Feride_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/e/e0/G%C3%B6zlerim_Sende_Kalacak_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/d/da/Hazine_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/9/9a/Kabe_Yollar%C4%B1nda_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/8/8f/Kalbin_Dili_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/6/66/K%C3%BC%C3%A7%C3%BCk_Kalpler_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/f/f7/Nene_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/a/ae/R%C4%B1zk_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/9/9a/Secde_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/6/67/T%C3%B6vbekar_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/6/6d/Vali_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/3/3e/Veysel_Karani_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/5/51/Yetim_Hakk%C4%B1_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
-  "https://upload.wikimedia.org/wikipedia/commons/b/b0/%C3%9Cmm%C3%BC%27n%C3%BCn_T%C3%BCrk%C3%BCs%C3%BC_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 6,
+  "https://upload.wikimedia.org/wikipedia/commons/9/9a/Bir_Tas_%C3%87orba_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/4/46/Bir_%C3%87ift_%C3%87izme_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/6/6b/Can%C4%B1m_Karde%C5%9Fim_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/b/b6/Eden_Bulur_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/2/25/Fadime%27_nin_Destan%C4%B1_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/3/3e/Feride_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/e/e0/G%C3%B6zlerim_Sende_Kalacak_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/d/da/Hazine_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/9/9a/Kabe_Yollar%C4%B1nda_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/8/8f/Kalbin_Dili_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/6/66/K%C3%BC%C3%A7%C3%BCk_Kalpler_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/f/f7/Nene_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/a/ae/R%C4%B1zk_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/9/9a/Secde_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/6/67/T%C3%B6vbekar_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/6/6d/Vali_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/3/3e/Veysel_Karani_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/5/51/Yetim_Hakk%C4%B1_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
+  "https://upload.wikimedia.org/wikipedia/commons/b/b0/%C3%9Cmm%C3%BC%27n%C3%BCn_T%C3%BCrk%C3%BCs%C3%BC_-_Kanal_7_TV_Filmi.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original": 7,
   "uT8RhLYmZZA": 0,
   "RGUZJzESWeo": 0,
   "lTMpvJukTvg": 0,
@@ -2406,7 +2406,7 @@
   "kVyvF84zEaA": 0,
   "OCy7b-K802E": 0,
   "F-FovuD3Sh4": 0,
-  "n_f6rr8uOd8": 3,
+  "n_f6rr8uOd8": 4,
   "guqpuNWQDhc": 0,
   "T6v8A8Ji3Bc": 0,
   "RCcO3Zh4ths": 0,
