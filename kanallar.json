@@ -1,6 +1,6 @@
 {
- "version": 202612170852,
- "updated": "2026-12-17",
+ "version": 202612240918,
+ "updated": "2026-12-24",
  "note": "Senderliste für die App Kurdî TV. Nur offizielle, frei ausgelieferte Quellen der Sender.",
  "channels": [
   {
@@ -57,8 +57,7 @@
    "name": "NTV",
    "type": "youtube",
    "channel": "UC9TDTjbOjFB9jADmPhSAPsw",
-   "note": "tirkî",
-   "off": true
+   "note": "tirkî"
   },
   {
    "group": "Nûçe",
@@ -66,8 +65,7 @@
    "type": "youtube",
    "channel": "UCi65FGbYYj-OzJm2luB_fNQ",
    "samsung": false,
-   "note": "tirkî",
-   "off": true
+   "note": "tirkî"
   },
   {
    "group": "Nûçe",
@@ -146,8 +144,7 @@
    "group": "Tirkî",
    "name": "Star TV",
    "type": "youtube",
-   "channel": "UCsFINj3y7SjBaeUxiSdRjlA",
-   "off": true
+   "channel": "UCsFINj3y7SjBaeUxiSdRjlA"
   },
   {
    "group": "Tirkî",
@@ -162,32 +159,28 @@
    "name": "Yaprak Dökümü 7/24",
    "type": "youtube",
    "channel": "UCi-nK74pBX9Ou66z1j7KYPQ",
-   "note": "dizi",
-   "off": true
+   "note": "dizi"
   },
   {
    "group": "Tirkî",
    "name": "Bir Zamanlar Çukurova 7/24",
    "type": "youtube",
    "channel": "UCdWD3k5SQUGXpHDkioiTFCw",
-   "note": "dizi",
-   "off": true
+   "note": "dizi"
   },
   {
    "group": "Tirkî",
    "name": "Gelin 7/24",
    "type": "youtube",
    "channel": "UC0vRwRiJdcIKoa2bbQZzo2Q",
-   "note": "dizi",
-   "off": true
+   "note": "dizi"
   },
   {
    "group": "Tirkî",
    "name": "Taşacak Bu Deniz 7/24",
    "type": "youtube",
    "channel": "UCx7gLo8iS4ofgNfBENUxWDA",
-   "note": "dizi",
-   "off": true
+   "note": "dizi"
   },
   {
    "group": "Tirkî",
@@ -278,15 +271,13 @@
    "group": "Dîn û Quran",
    "name": "Diyanet TV",
    "type": "youtube",
-   "channel": "UC3d1AdmvAP6Jq16-WpD086g",
-   "off": true
+   "channel": "UC3d1AdmvAP6Jq16-WpD086g"
   },
   {
    "group": "Dîn û Quran",
    "name": "Semerkand TV",
    "type": "youtube",
-   "channel": "UClPSWo5-c28YaFzUawH_oHA",
-   "off": true
+   "channel": "UClPSWo5-c28YaFzUawH_oHA"
   },
   {
    "group": "Çand û kevneşopî",
