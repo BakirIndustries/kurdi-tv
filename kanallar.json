@@ -1,6 +1,6 @@
 {
- "version": 202612260905,
- "updated": "2026-12-26",
+ "version": 202612310953,
+ "updated": "2026-12-31",
  "note": "Senderliste für die App Kurdî TV. Nur offizielle, frei ausgelieferte Quellen der Sender.",
  "channels": [
   {
@@ -133,7 +133,8 @@
    "name": "TRT Çocuk",
    "type": "stream",
    "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
-   "note": "çocuk"
+   "note": "çocuk",
+   "off": true
   },
   {
    "group": "Tirkî",
